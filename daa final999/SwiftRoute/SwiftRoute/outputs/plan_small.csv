@@ -1,0 +1,16 @@
+trip,van,depart_h,stop_order,destination,parcel,weight_kg,volume_l,priority,deadline_h,eta_h,status
+1,1,0.0,1,Vatika Chowk,P010,9,4,3,8.0,0.64,on-time
+1,1,0.0,2,Sector 49,P004,3,2,5,11.7,0.77,on-time
+1,1,0.0,3,Golf Course Road,P015,2,1,1,4.6,1.13,on-time
+1,1,0.0,4,IFFCO Chowk,P007,1,14,5,2.8,1.42,on-time
+1,1,0.0,5,Sikanderpur,P011,2,8,3,6.9,1.59,on-time
+1,1,0.0,6,DLF Phase 3,P005,11,1,5,13.8,1.73,on-time
+1,1,0.0,7,Cyber Hub,P009,8,6,4,9.1,1.83,on-time
+1,1,0.0,8,Sector 14,P012,2,12,3,5.8,2.23,on-time
+2,1,3.85,1,Vatika Chowk,P013,9,5,1,2.8,4.49,LATE
+2,1,3.85,2,Huda City Centre,P003,11,10,2,3.1,5.05,LATE
+2,1,3.85,2,Huda City Centre,P001,9,14,4,7.4,5.05,on-time
+2,1,3.85,2,Huda City Centre,P006,11,12,5,9.8,5.05,on-time
+3,1,6.49,1,Sohna Chowk,P008,4,15,2,9.2,6.56,on-time
+3,1,6.49,2,Udyog Vihar,P002,10,4,2,11.6,8.03,on-time
+3,1,6.49,3,Cyber Hub,P014,2,7,1,12.2,8.16,on-time

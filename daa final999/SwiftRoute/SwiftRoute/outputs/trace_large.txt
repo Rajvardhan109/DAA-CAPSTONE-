@@ -1,0 +1,936 @@
+Trip 1 | Van 1 | depart 00:00h -> back 06:08h | load 40/40 kg, 50/50 L | SwiftScore 481
+  route method: UrgentNN   candidate lengths (km): {'NN': 158.62, 'NN+2opt': 158.62, 'UrgentNN': 161.62}
+  stops: DEPOT -> C049 -> C090 -> C115 -> C106 -> C052 -> C095 -> C020 -> C085 -> C080 -> DEPOT  (161.62 km)
+  full road path: DEPOT > C036 > C029 > C075 > C049 > C100 > C090 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C053 > C115 > C053 > C106 > C017 > C068 > C050 > C041 > C031 > C055 > C052 > C046 > C070 > C095 > C103 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C085 > C088 > C020 > C088 > C085 > C027 > C096 > C079 > C025 > C080 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P112 -> C049                6kg  9L prio 5 deadline  2.1h  ETA 00:24h  [ok]
+    P283 -> C090                3kg  7L prio 4 deadline  3.8h  ETA 00:43h  [ok]
+    P159 -> C115                7kg  6L prio 5 deadline  2.5h  ETA 01:49h  [ok]
+    P376 -> C106                2kg  1L prio 3 deadline  3.2h  ETA 02:02h  [ok]
+    P347 -> C052                3kg  4L prio 5 deadline  3.2h  ETA 02:51h  [ok]
+    P048 -> C095                4kg  1L prio 1 deadline  3.1h  ETA 03:03h  [ok]
+    P228 -> C020                1kg  9L prio 3 deadline  2.6h  ETA 04:32h  [LATE]
+    P276 -> C085                5kg  5L prio 5 deadline  4.0h  ETA 04:51h  [LATE]
+    P462 -> C080                9kg  8L prio 4 deadline  4.5h  ETA 05:15h  [LATE]
+
+Trip 2 | Van 2 | depart 00:00h -> back 03:53h | load 38/40 kg, 50/50 L | SwiftScore 326
+  route method: NN+2opt   candidate lengths (km): {'NN': 103.35, 'NN+2opt': 101.26, 'UrgentNN': 114.32}
+  stops: DEPOT -> C059 -> C109 -> C009 -> C087 -> C055 -> C017 -> DEPOT  (101.26 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C087 > C070 > C046 > C052 > C055 > C031 > C041 > C050 > C068 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P479 -> C059                6kg 13L prio 5 deadline  3.6h  ETA 00:23h  [ok]
+    P343 -> C109                4kg 14L prio 5 deadline  3.6h  ETA 01:01h  [ok]
+    P372 -> C009                2kg  9L prio 4 deadline  5.6h  ETA 01:20h  [ok]
+    P373 -> C087                4kg  2L prio 3 deadline  5.4h  ETA 02:06h  [ok]
+    P168 -> C055               10kg  7L prio 5 deadline  3.5h  ETA 02:27h  [ok]
+    P227 -> C017               12kg  5L prio 3 deadline  2.2h  ETA 03:04h  [LATE]
+
+Trip 3 | Van 3 | depart 00:00h -> back 05:02h | load 40/40 kg, 50/50 L | SwiftScore 279
+  route method: NN   candidate lengths (km): {'NN': 133.55, 'NN+2opt': 133.55, 'UrgentNN': 133.55}
+  stops: DEPOT -> C036 -> C043 -> C022 -> C110 -> C085 -> C052 -> C117 -> DEPOT  (133.55 km)
+  full road path: DEPOT > C036 > C007 > C042 > C030 > C043 > C078 > C081 > C047 > C069 > C022 > C025 > C079 > C110 > C096 > C027 > C085 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C070 > C046 > C052 > C055 > C031 > C041 > C050 > C068 > C017 > C106 > C053 > C115 > C117 > C115 > C053 > C106 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P407 -> C036                7kg  4L prio 2 deadline  5.4h  ETA 00:05h  [ok]
+    P119 -> C043                7kg  3L prio 1 deadline  3.1h  ETA 00:26h  [ok]
+    P158 -> C022                6kg  9L prio 3 deadline  3.1h  ETA 00:58h  [ok]
+    P339 -> C110                4kg  6L prio 3 deadline  6.0h  ETA 01:16h  [ok]
+    P433 -> C085                7kg  9L prio 5 deadline  5.3h  ETA 01:34h  [ok]
+    P195 -> C052                4kg 10L prio 2 deadline  2.6h  ETA 02:55h  [LATE]
+    P120 -> C117                5kg  9L prio 3 deadline  3.2h  ETA 03:57h  [LATE]
+
+Trip 4 | Van 4 | depart 00:00h -> back 05:08h | load 40/40 kg, 50/50 L | SwiftScore 293
+  route method: NN+2opt   candidate lengths (km): {'NN': 173.49, 'NN+2opt': 136.61, 'UrgentNN': 145.26}
+  stops: DEPOT -> C027 -> C038 -> C066 -> C097 -> C051 -> C031 -> C103 -> DEPOT  (136.61 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C059 > C100 > C038 > C034 > C066 > C004 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C051 > C017 > C068 > C050 > C041 > C031 > C055 > C052 > C046 > C070 > C095 > C103 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P377 -> C027                4kg 14L prio 4 deadline  5.2h  ETA 00:53h  [ok]
+    P482 -> C038                9kg  5L prio 3 deadline  6.3h  ETA 01:52h  [ok]
+    P247 -> C066               10kg  2L prio 2 deadline  5.4h  ETA 02:06h  [ok]
+    P178 -> C097                5kg  2L prio 4 deadline  6.2h  ETA 02:43h  [ok]
+    P236 -> C051                6kg  2L prio 3 deadline  6.1h  ETA 03:19h  [ok]
+    P455 -> C031                1kg 11L prio 2 deadline  4.4h  ETA 03:59h  [ok]
+    P033 -> C103                5kg 14L prio 5 deadline  5.6h  ETA 04:29h  [ok]
+
+Trip 5 | Van 5 | depart 00:00h -> back 04:39h | load 40/40 kg, 47/50 L | SwiftScore 262
+  route method: NN   candidate lengths (km): {'NN': 121.86, 'NN+2opt': 121.86, 'UrgentNN': 121.86}
+  stops: DEPOT -> C111 -> C028 -> C096 -> C045 -> C049 -> C034 -> C051 -> DEPOT  (121.86 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C079 > C025 > C022 > C069 > C047 > C081 > C045 > C116 > C059 > C049 > C100 > C038 > C034 > C038 > C090 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C051 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P019 -> C111                5kg  8L prio 1 deadline  2.4h  ETA 00:13h  [ok]
+    P412 -> C028               11kg  6L prio 3 deadline  5.2h  ETA 00:42h  [ok]
+    P452 -> C096                9kg  2L prio 4 deadline  7.6h  ETA 00:59h  [ok]
+    P145 -> C045                2kg  8L prio 1 deadline  3.3h  ETA 01:43h  [ok]
+    P118 -> C049                6kg  4L prio 5 deadline  7.2h  ETA 02:09h  [ok]
+    P176 -> C034                6kg 13L prio 4 deadline  5.7h  ETA 02:33h  [ok]
+    P053 -> C051                1kg  6L prio 1 deadline  7.4h  ETA 03:44h  [ok]
+
+Trip 6 | Van 6 | depart 00:00h -> back 04:34h | load 38/40 kg, 50/50 L | SwiftScore 246
+  route method: NN+2opt   candidate lengths (km): {'NN': 124.11, 'NN+2opt': 121.88, 'UrgentNN': 149.93}
+  stops: DEPOT -> C041 -> C051 -> C115 -> C066 -> C038 -> C067 -> DEPOT  (121.88 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C051 > C053 > C115 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C097 > C098 > C002 > C004 > C066 > C034 > C038 > C100 > C059 > C043 > C078 > C081 > C047 > C069 > C022 > C080 > C067 > C080 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P405 -> C041                3kg  5L prio 3 deadline  7.6h  ETA 00:21h  [ok]
+    P189 -> C051                8kg  6L prio 4 deadline  7.7h  ETA 00:55h  [ok]
+    P010 -> C115                2kg 12L prio 3 deadline  7.7h  ETA 01:07h  [ok]
+    P440 -> C066               12kg  2L prio 2 deadline  4.3h  ETA 02:21h  [ok]
+    P277 -> C038                3kg 14L prio 4 deadline  7.7h  ETA 02:35h  [ok]
+    P267 -> C067               10kg 11L prio 4 deadline  7.8h  ETA 03:33h  [ok]
+
+Trip 7 | Van 7 | depart 00:00h -> back 03:04h | load 40/40 kg, 48/50 L | SwiftScore 206
+  route method: NN+2opt   candidate lengths (km): {'NN': 92.99, 'NN+2opt': 76.87, 'UrgentNN': 95.61}
+  stops: DEPOT -> C049 -> C002 -> C062 -> C011 -> C046 -> C087 -> DEPOT  (76.87 km)
+  full road path: DEPOT > C036 > C029 > C075 > C049 > C100 > C090 > C002 > C098 > C097 > C062 > C054 > C005 > C056 > C011 > C041 > C031 > C055 > C052 > C046 > C070 > C087 > C095 > C103 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P020 -> C049                7kg 13L prio 3 deadline  7.1h  ETA 00:24h  [ok]
+    P368 -> C002                5kg  2L prio 1 deadline  5.7h  ETA 00:51h  [ok]
+    P064 -> C062                3kg 14L prio 4 deadline  8.1h  ETA 01:16h  [ok]
+    P356 -> C011                6kg  3L prio 1 deadline  7.2h  ETA 01:39h  [ok]
+    P476 -> C046                7kg 14L prio 3 deadline  5.6h  ETA 02:04h  [ok]
+    P155 -> C087               12kg  2L prio 4 deadline  8.0h  ETA 02:15h  [ok]
+
+Trip 8 | Van 8 | depart 00:00h -> back 04:04h | load 39/40 kg, 50/50 L | SwiftScore 273
+  route method: NN   candidate lengths (km): {'NN': 106.91, 'NN+2opt': 106.91, 'UrgentNN': 106.91}
+  stops: DEPOT -> C043 -> C081 -> C025 -> C062 -> C097 -> C115 -> DEPOT  (106.91 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C081 > C047 > C069 > C022 > C025 > C109 > C028 > C019 > C009 > C021 > C077 > C119 > C083 > C001 > C005 > C054 > C062 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C053 > C115 > C053 > C106 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P366 -> C043               12kg  7L prio 3 deadline  5.6h  ETA 00:17h  [ok]
+    P261 -> C081                1kg 14L prio 5 deadline  9.3h  ETA 00:33h  [ok]
+    P234 -> C025               10kg  8L prio 5 deadline  9.0h  ETA 00:59h  [ok]
+    P292 -> C062                3kg  1L prio 5 deadline  9.0h  ETA 02:12h  [ok]
+    P444 -> C097                2kg 15L prio 3 deadline  8.9h  ETA 02:21h  [ok]
+    P252 -> C115               11kg  5L prio 2 deadline  4.9h  ETA 03:03h  [ok]
+
+Trip 9 | Van 9 | depart 00:00h -> back 04:14h | load 39/40 kg, 50/50 L | SwiftScore 287
+  route method: NN   candidate lengths (km): {'NN': 107.03, 'NN+2opt': 107.03, 'UrgentNN': 118.57}
+  stops: DEPOT -> C107 -> C059 -> C086 -> C096 -> C085 -> C105 -> C101 -> C050 -> DEPOT  (107.03 km)
+  full road path: DEPOT > C042 > C107 > C030 > C043 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C085 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C087 > C101 > C087 > C070 > C046 > C052 > C055 > C031 > C041 > C050 > C041 > C001 > C039 > DEPOT
+    P109 -> C107                4kg 13L prio 2 deadline  4.1h  ETA 00:08h  [ok]
+    P381 -> C059                1kg  2L prio 5 deadline  9.6h  ETA 00:29h  [ok]
+    P090 -> C086               10kg  1L prio 3 deadline  9.3h  ETA 00:51h  [ok]
+    P445 -> C096                1kg 11L prio 2 deadline  9.1h  ETA 01:21h  [ok]
+    P208 -> C085                5kg 12L prio 5 deadline  9.4h  ETA 01:34h  [ok]
+    P188 -> C105                4kg  7L prio 1 deadline  9.4h  ETA 02:36h  [ok]
+    P146 -> C101               10kg  2L prio 2 deadline  5.7h  ETA 03:04h  [ok]
+    P326 -> C050                4kg  2L prio 3 deadline  9.5h  ETA 03:46h  [ok]
+
+Trip 10 | Van 10 | depart 00:00h -> back 03:44h | load 40/40 kg, 50/50 L | SwiftScore 226
+  route method: NN+2opt   candidate lengths (km): {'NN': 106.49, 'NN+2opt': 97.24, 'UrgentNN': 104.8}
+  stops: DEPOT -> C068 -> C051 -> C082 -> C001 -> C111 -> C022 -> DEPOT  (97.24 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C051 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C062 > C054 > C005 > C001 > C083 > C119 > C111 > C021 > C009 > C019 > C028 > C069 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P395 -> C068               11kg  3L prio 1 deadline  7.7h  ETA 00:34h  [ok]
+    P151 -> C051               11kg 15L prio 5 deadline  9.8h  ETA 00:55h  [ok]
+    P421 -> C082                7kg  8L prio 3 deadline  9.7h  ETA 01:29h  [ok]
+    P400 -> C001                9kg  4L prio 3 deadline  9.9h  ETA 01:52h  [ok]
+    P167 -> C111                1kg  5L prio 2 deadline  9.6h  ETA 02:17h  [ok]
+    P184 -> C022                1kg 15L prio 5 deadline 10.0h  ETA 02:55h  [ok]
+
+Trip 11 | Van 11 | depart 00:00h -> back 04:39h | load 40/40 kg, 49/50 L | SwiftScore 243
+  route method: NN   candidate lengths (km): {'NN': 124.47, 'NN+2opt': 124.47, 'UrgentNN': 124.47}
+  stops: DEPOT -> C031 -> C095 -> C079 -> C112 -> C038 -> C099 -> DEPOT  (124.47 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C052 > C046 > C070 > C095 > C103 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C112 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C059 > C100 > C038 > C034 > C066 > C099 > C066 > C034 > C038 > C100 > C059 > C043 > C030 > C042 > DEPOT
+    P190 -> C031                5kg  5L prio 1 deadline  9.4h  ETA 00:26h  [ok]
+    P468 -> C095                8kg  5L prio 5 deadline 10.4h  ETA 00:49h  [ok]
+    P097 -> C079                6kg  8L prio 3 deadline  9.9h  ETA 01:53h  [ok]
+    P266 -> C112                2kg 13L prio 3 deadline 10.3h  ETA 02:17h  [ok]
+    P318 -> C038                7kg  5L prio 4 deadline 10.7h  ETA 03:29h  [ok]
+    P194 -> C099               12kg 13L prio 5 deadline  9.8h  ETA 03:48h  [ok]
+
+Trip 12 | Van 12 | depart 00:00h -> back 04:02h | load 40/40 kg, 48/50 L | SwiftScore 234
+  route method: NN+2opt   candidate lengths (km): {'NN': 105.03, 'NN+2opt': 103.49, 'UrgentNN': 105.03}
+  stops: DEPOT -> C036 -> C097 -> C045 -> C116 -> C043 -> C048 -> C061 -> DEPOT  (103.49 km)
+  full road path: DEPOT > C036 > C029 > C098 > C097 > C098 > C002 > C090 > C100 > C116 > C045 > C116 > C059 > C043 > C030 > C107 > C111 > C077 > C058 > C105 > C048 > C108 > C023 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P008 -> C036                6kg  9L prio 2 deadline  7.4h  ETA 00:05h  [ok]
+    P330 -> C097                6kg  7L prio 5 deadline 10.9h  ETA 00:36h  [ok]
+    P478 -> C045                2kg 15L prio 1 deadline  4.5h  ETA 01:27h  [ok]
+    P163 -> C116                2kg  6L prio 1 deadline 10.7h  ETA 01:39h  [ok]
+    P269 -> C043                2kg  2L prio 4 deadline 10.8h  ETA 01:56h  [ok]
+    P424 -> C048               11kg  3L prio 3 deadline 10.8h  ETA 02:38h  [ok]
+    P389 -> C061               11kg  6L prio 3 deadline  8.8h  ETA 03:03h  [ok]
+
+Trip 13 | Van 13 | depart 00:00h -> back 04:37h | load 40/40 kg, 50/50 L | SwiftScore 194
+  route method: NN+2opt   candidate lengths (km): {'NN': 123.84, 'NN+2opt': 123.6, 'UrgentNN': 125.11}
+  stops: DEPOT -> C042 -> C016 -> C085 -> C112 -> C026 -> C044 -> DEPOT  (123.60 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C085 > C018 > C112 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C119 > C083 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C044 > C053 > C106 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P344 -> C042                7kg 13L prio 2 deadline  6.2h  ETA 00:06h  [ok]
+    P034 -> C016                4kg 14L prio 2 deadline 11.2h  ETA 00:40h  [ok]
+    P437 -> C085               12kg  5L prio 3 deadline 11.2h  ETA 01:11h  [ok]
+    P333 -> C112                8kg  7L prio 2 deadline  9.6h  ETA 01:26h  [ok]
+    P113 -> C026                6kg  3L prio 3 deadline 11.0h  ETA 01:39h  [ok]
+    P320 -> C044                3kg  8L prio 4 deadline 11.1h  ETA 03:33h  [ok]
+
+Trip 14 | Van 14 | depart 00:00h -> back 03:45h | load 40/40 kg, 50/50 L | SwiftScore 185
+  route method: NN   candidate lengths (km): {'NN': 97.54, 'NN+2opt': 97.54, 'UrgentNN': 98.65}
+  stops: DEPOT -> C078 -> C110 -> C048 -> C023 -> C046 -> C052 -> DEPOT  (97.54 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C110 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C061 > C060 > C101 > C087 > C070 > C046 > C052 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P254 -> C078                2kg 13L prio 3 deadline 12.1h  ETA 00:22h  [ok]
+    P197 -> C110                5kg 13L prio 1 deadline  3.6h  ETA 00:59h  [ok]
+    P062 -> C048                8kg  3L prio 3 deadline 12.0h  ETA 01:58h  [ok]
+    P046 -> C023                7kg  9L prio 2 deadline  8.3h  ETA 02:19h  [ok]
+    P492 -> C046               12kg  1L prio 4 deadline 11.4h  ETA 02:55h  [ok]
+    P355 -> C052                6kg 11L prio 1 deadline  4.7h  ETA 03:03h  [ok]
+
+Trip 15 | Van 15 | depart 00:00h -> back 05:33h | load 40/40 kg, 45/50 L | SwiftScore 217
+  route method: NN+2opt   candidate lengths (km): {'NN': 154.62, 'NN+2opt': 153.77, 'UrgentNN': 164.94}
+  stops: DEPOT -> C117 -> C054 -> C119 -> C061 -> C067 -> DEPOT  (153.77 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C115 > C117 > C115 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C062 > C054 > C005 > C001 > C083 > C119 > C058 > C105 > C048 > C108 > C023 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C025 > C080 > C067 > C080 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P495 -> C117                2kg 14L prio 4 deadline 12.2h  ETA 01:00h  [ok]
+    P466 -> C054                2kg  8L prio 4 deadline 12.2h  ETA 01:50h  [ok]
+    P256 -> C119               12kg  4L prio 5 deadline 12.3h  ETA 02:21h  [ok]
+    P329 -> C061               12kg  4L prio 2 deadline  7.1h  ETA 03:05h  [ok]
+    P157 -> C067               12kg 15L prio 4 deadline 11.0h  ETA 04:32h  [ok]
+
+Trip 16 | Van 7 | depart 03:19h -> back 06:52h | load 40/40 kg, 50/50 L | SwiftScore 232
+  route method: UrgentNN   candidate lengths (km): {'NN': 99.88, 'NN+2opt': 87.79, 'UrgentNN': 89.05}
+  stops: DEPOT -> C007 -> C036 -> C059 -> C038 -> C078 -> C119 -> C061 -> DEPOT  (89.05 km)
+  full road path: DEPOT > C007 > C036 > C007 > C042 > C030 > C043 > C059 > C100 > C038 > C100 > C059 > C043 > C078 > C043 > C030 > C107 > C111 > C119 > C058 > C105 > C048 > C108 > C023 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P309 -> C007                7kg 10L prio 1 deadline  3.4h  ETA 03:23h  [ok]
+    P098 -> C036                3kg 12L prio 1 deadline  7.2h  ETA 03:29h  [ok]
+    P149 -> C059               10kg 11L prio 1 deadline  2.1h  ETA 03:56h  [LATE]
+    P396 -> C059               10kg  4L prio 2 deadline 10.1h  ETA 03:56h  [ok]
+    P464 -> C038                2kg  7L prio 1 deadline 12.1h  ETA 04:11h  [ok]
+    P288 -> C078                2kg  3L prio 2 deadline 12.8h  ETA 04:36h  [ok]
+    P177 -> C119                4kg  1L prio 5 deadline 12.9h  ETA 05:10h  [ok]
+    P210 -> C061                2kg  2L prio 4 deadline 13.2h  ETA 05:53h  [ok]
+
+Trip 17 | Van 10 | depart 03:59h -> back 08:54h | load 39/40 kg, 44/50 L | SwiftScore 224
+  route method: NN+2opt   candidate lengths (km): {'NN': 143.01, 'NN+2opt': 132.09, 'UrgentNN': 145.5}
+  stops: DEPOT -> C098 -> C059 -> C057 -> C091 -> C074 -> C068 -> DEPOT  (132.09 km)
+  full road path: DEPOT > C036 > C029 > C098 > C002 > C090 > C100 > C059 > C043 > C078 > C081 > C047 > C032 > C057 > C022 > C025 > C079 > C091 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C074 > C061 > C060 > C101 > C037 > C065 > C006 > C094 > C071 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P312 -> C098               10kg  9L prio 4 deadline 13.8h  ETA 04:22h  [ok]
+    P071 -> C059               11kg  4L prio 4 deadline 13.7h  ETA 04:53h  [ok]
+    P499 -> C057                4kg  4L prio 4 deadline 13.9h  ETA 05:29h  [ok]
+    P453 -> C091                1kg  9L prio 2 deadline 13.6h  ETA 05:50h  [ok]
+    P375 -> C074                9kg  4L prio 4 deadline 13.9h  ETA 07:07h  [ok]
+    P045 -> C068                4kg 14L prio 2 deadline 13.9h  ETA 08:14h  [ok]
+
+Trip 18 | Van 14 | depart 04:00h -> back 08:14h | load 39/40 kg, 49/50 L | SwiftScore 191
+  route method: NN+2opt   candidate lengths (km): {'NN': 119.11, 'NN+2opt': 109.25, 'UrgentNN': 113.28}
+  stops: DEPOT -> C056 -> C029 -> C066 -> C027 -> C085 -> C026 -> C042 -> DEPOT  (109.25 km)
+  full road path: DEPOT > C039 > C001 > C041 > C056 > C041 > C001 > C039 > DEPOT > C036 > C029 > C075 > C049 > C100 > C038 > C034 > C066 > C034 > C038 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C085 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P459 -> C056                7kg  6L prio 3 deadline 14.3h  ETA 04:23h  [ok]
+    P175 -> C029                7kg 12L prio 3 deadline 13.8h  ETA 05:02h  [ok]
+    P255 -> C066               10kg  3L prio 3 deadline 14.0h  ETA 05:41h  [ok]
+    P428 -> C027                5kg  8L prio 1 deadline  8.3h  ETA 06:49h  [ok]
+    P280 -> C085                4kg  6L prio 1 deadline 13.3h  ETA 06:58h  [ok]
+    P384 -> C026                3kg  8L prio 1 deadline 10.5h  ETA 07:06h  [ok]
+    P477 -> C042                3kg  6L prio 4 deadline 14.5h  ETA 08:02h  [ok]
+
+Trip 19 | Van 2 | depart 04:08h -> back 09:15h | load 40/40 kg, 50/50 L | SwiftScore 248
+  route method: NN   candidate lengths (km): {'NN': 136.4, 'NN+2opt': 136.4, 'UrgentNN': 138.92}
+  stops: DEPOT -> C024 -> C118 -> C113 -> C079 -> C048 -> C064 -> C093 -> DEPOT  (136.40 km)
+  full road path: DEPOT > C039 > C001 > C005 > C054 > C024 > C082 > C118 > C082 > C097 > C098 > C002 > C090 > C038 > C034 > C113 > C014 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C064 > C015 > C093 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P070 -> C024                9kg  9L prio 4 deadline 15.0h  ETA 04:36h  [ok]
+    P364 -> C118                2kg  3L prio 2 deadline 14.6h  ETA 04:51h  [ok]
+    P432 -> C113                8kg  4L prio 4 deadline 15.0h  ETA 05:40h  [ok]
+    P398 -> C079                1kg  9L prio 2 deadline 14.7h  ETA 06:38h  [ok]
+    P089 -> C048                6kg  5L prio 3 deadline 15.2h  ETA 07:33h  [ok]
+    P359 -> C064               11kg 11L prio 5 deadline 14.8h  ETA 07:00h  [ok]
+    P251 -> C093                3kg  9L prio 2 deadline 15.2h  ETA 08:12h  [ok]
+
+Trip 20 | Van 12 | depart 04:17h -> back 08:42h | load 38/40 kg, 50/50 L | SwiftScore 234
+  route method: NN   candidate lengths (km): {'NN': 117.37, 'NN+2opt': 117.37, 'UrgentNN': 136.37}
+  stops: DEPOT -> C039 -> C055 -> C071 -> C115 -> C118 -> C025 -> DEPOT  (117.37 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C006 > C094 > C071 > C068 > C017 > C106 > C053 > C115 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C062 > C054 > C005 > C001 > C083 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C025 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P072 -> C039                3kg 14L prio 4 deadline 15.9h  ETA 04:25h  [ok]
+    P461 -> C055               12kg  2L prio 5 deadline 15.7h  ETA 04:53h  [ok]
+    P430 -> C071                4kg 10L prio 2 deadline 14.0h  ETA 05:23h  [ok]
+    P221 -> C115                3kg  3L prio 2 deadline 15.6h  ETA 05:55h  [ok]
+    P497 -> C118                5kg 14L prio 5 deadline 15.5h  ETA 06:29h  [ok]
+    P054 -> C025               11kg  7L prio 3 deadline 13.1h  ETA 07:51h  [ok]
+
+Trip 21 | Van 8 | depart 04:19h -> back 07:28h | load 40/40 kg, 49/50 L | SwiftScore 190
+  route method: NN+2opt   candidate lengths (km): {'NN': 82.87, 'NN+2opt': 79.36, 'UrgentNN': 100.31}
+  stops: DEPOT -> C042 -> C064 -> C101 -> C052 -> C062 -> C098 -> DEPOT  (79.36 km)
+  full road path: DEPOT > C042 > C111 > C077 > C058 > C105 > C048 > C108 > C023 > C064 > C061 > C060 > C101 > C087 > C070 > C046 > C052 > C055 > C031 > C041 > C056 > C005 > C054 > C062 > C097 > C098 > C029 > C036 > DEPOT
+    P011 -> C042                4kg  9L prio 3 deadline 16.7h  ETA 04:25h  [ok]
+    P042 -> C064                5kg 10L prio 3 deadline 17.0h  ETA 05:18h  [ok]
+    P392 -> C101                3kg 11L prio 1 deadline 14.1h  ETA 05:40h  [ok]
+    P199 -> C052               12kg  4L prio 2 deadline 15.9h  ETA 06:02h  [ok]
+    P047 -> C062                9kg  8L prio 4 deadline 16.9h  ETA 06:42h  [ok]
+    P299 -> C098                7kg  7L prio 4 deadline 16.7h  ETA 06:00h  [ok]
+
+Trip 22 | Van 9 | depart 04:29h -> back 09:06h | load 38/40 kg, 49/50 L | SwiftScore 202
+  route method: NN+2opt   candidate lengths (km): {'NN': 135.15, 'NN+2opt': 123.63, 'UrgentNN': 126.63}
+  stops: DEPOT -> C092 -> C044 -> C065 -> C052 -> C021 -> C016 -> DEPOT  (123.63 km)
+  full road path: DEPOT > C036 > C029 > C098 > C092 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C053 > C044 > C053 > C106 > C017 > C068 > C071 > C094 > C006 > C065 > C012 > C052 > C046 > C070 > C095 > C103 > C105 > C058 > C077 > C021 > C009 > C019 > C016 > C086 > C078 > C043 > C030 > C042 > DEPOT
+    P239 -> C092               11kg 14L prio 4 deadline 17.4h  ETA 05:04h  [ok]
+    P401 -> C044                1kg 12L prio 3 deadline 17.0h  ETA 06:10h  [ok]
+    P076 -> C065                6kg  6L prio 1 deadline 11.1h  ETA 07:09h  [ok]
+    P336 -> C052                3kg  9L prio 4 deadline 17.3h  ETA 07:21h  [ok]
+    P287 -> C021                6kg  6L prio 5 deadline 17.2h  ETA 08:06h  [ok]
+    P273 -> C016               11kg  2L prio 1 deadline 12.0h  ETA 08:26h  [ok]
+
+Trip 23 | Van 6 | depart 04:49h -> back 09:03h | load 39/40 kg, 50/50 L | SwiftScore 199
+  route method: NN+2opt   candidate lengths (km): {'NN': 113.64, 'NN+2opt': 109.4, 'UrgentNN': 123.54}
+  stops: DEPOT -> C001 -> C041 -> C035 -> C090 -> C059 -> C086 -> C076 -> DEPOT  (109.40 km)
+  full road path: DEPOT > C039 > C001 > C041 > C056 > C005 > C054 > C062 > C097 > C098 > C002 > C004 > C099 > C035 > C034 > C038 > C090 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C076 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P016 -> C001                1kg  7L prio 3 deadline 18.0h  ETA 05:02h  [ok]
+    P447 -> C041                9kg  7L prio 1 deadline  5.9h  ETA 05:14h  [ok]
+    P171 -> C035               11kg  7L prio 2 deadline 17.4h  ETA 06:19h  [ok]
+    P420 -> C090                5kg  6L prio 5 deadline 17.5h  ETA 06:42h  [ok]
+    P439 -> C059                2kg  1L prio 2 deadline 17.7h  ETA 06:58h  [ok]
+    P215 -> C086                5kg  8L prio 1 deadline 12.1h  ETA 07:21h  [ok]
+    P079 -> C076                6kg 14L prio 3 deadline 18.1h  ETA 07:59h  [ok]
+
+Trip 24 | Van 13 | depart 04:52h -> back 08:17h | load 32/40 kg, 46/50 L | SwiftScore 235
+  route method: NN+2opt   candidate lengths (km): {'NN': 97.81, 'NN+2opt': 89.76, 'UrgentNN': 98.08}
+  stops: DEPOT -> C039 -> C064 -> C105 -> C107 -> C066 -> DEPOT  (89.76 km)
+  full road path: DEPOT > C039 > C083 > C119 > C058 > C105 > C048 > C108 > C023 > C064 > C023 > C108 > C048 > C105 > C058 > C077 > C111 > C107 > C030 > C043 > C059 > C100 > C038 > C034 > C066 > C034 > C038 > C100 > C059 > C043 > C030 > C042 > DEPOT
+    P240 -> C039               10kg  6L prio 4 deadline 18.5h  ETA 05:00h  [ok]
+    P111 -> C064                2kg 12L prio 5 deadline 18.5h  ETA 05:54h  [ok]
+    P406 -> C105                3kg 11L prio 5 deadline 18.3h  ETA 06:25h  [ok]
+    P472 -> C107                6kg 11L prio 5 deadline 18.3h  ETA 06:52h  [ok]
+    P083 -> C066               11kg  6L prio 3 deadline 18.1h  ETA 07:31h  [ok]
+
+Trip 25 | Van 5 | depart 04:54h -> back 09:05h | load 37/40 kg, 50/50 L | SwiftScore 221
+  route method: NN+2opt   candidate lengths (km): {'NN': 113.16, 'NN+2opt': 110.76, 'UrgentNN': 122.69}
+  stops: DEPOT -> C111 -> C085 -> C016 -> C049 -> C098 -> C106 -> DEPOT  (110.76 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C085 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C075 > C049 > C075 > C029 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P268 -> C111                2kg 11L prio 1 deadline 18.9h  ETA 05:06h  [ok]
+    P156 -> C085               11kg  4L prio 4 deadline 19.1h  ETA 05:56h  [ok]
+    P128 -> C016                5kg  5L prio 3 deadline 19.1h  ETA 06:27h  [ok]
+    P103 -> C049                1kg 13L prio 5 deadline 18.8h  ETA 07:01h  [ok]
+    P451 -> C098               11kg  2L prio 5 deadline 19.0h  ETA 07:29h  [ok]
+    P481 -> C106                7kg 15L prio 2 deadline  9.1h  ETA 08:12h  [ok]
+
+Trip 26 | Van 11 | depart 04:54h -> back 08:17h | load 40/40 kg, 36/50 L | SwiftScore 230
+  route method: NN   candidate lengths (km): {'NN': 86.63, 'NN+2opt': 86.63, 'UrgentNN': 102.85}
+  stops: DEPOT -> C001 -> C005 -> C097 -> C003 -> C019 -> C081 -> DEPOT  (86.63 km)
+  full road path: DEPOT > C039 > C001 > C005 > C054 > C062 > C097 > C062 > C054 > C005 > C056 > C050 > C003 > C050 > C041 > C001 > C083 > C119 > C077 > C021 > C009 > C019 > C016 > C086 > C078 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P415 -> C001                6kg  9L prio 5 deadline 19.7h  ETA 05:07h  [ok]
+    P063 -> C005                2kg  3L prio 2 deadline 19.7h  ETA 05:18h  [ok]
+    P409 -> C097               10kg  3L prio 5 deadline 19.3h  ETA 05:36h  [ok]
+    P390 -> C003                8kg  6L prio 4 deadline 19.7h  ETA 06:14h  [ok]
+    P237 -> C019                4kg 12L prio 1 deadline 10.3h  ETA 07:17h  [ok]
+    P238 -> C081               10kg  3L prio 4 deadline 19.2h  ETA 07:45h  [ok]
+
+Trip 27 | Van 3 | depart 05:17h -> back 09:18h | load 39/40 kg, 46/50 L | SwiftScore 215
+  route method: NN   candidate lengths (km): {'NN': 108.06, 'NN+2opt': 108.06, 'UrgentNN': 108.06}
+  stops: DEPOT -> C069 -> C022 -> C026 -> C064 -> C060 -> DEPOT  (108.06 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C081 > C047 > C069 > C022 > C025 > C079 > C096 > C027 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C064 > C061 > C060 > C101 > C087 > C095 > C103 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P500 -> C069               12kg 11L prio 3 deadline 18.4h  ETA 05:58h  [ok]
+    P361 -> C022               11kg 14L prio 4 deadline 20.7h  ETA 06:06h  [ok]
+    P435 -> C026                2kg  8L prio 4 deadline 20.2h  ETA 06:32h  [ok]
+    P338 -> C064                3kg  5L prio 5 deadline 20.5h  ETA 07:00h  [ok]
+    P337 -> C060               11kg  8L prio 4 deadline 19.9h  ETA 08:16h  [ok]
+
+Trip 28 | Van 4 | depart 05:23h -> back 09:34h | load 40/40 kg, 45/50 L | SwiftScore 198
+  route method: NN+2opt   candidate lengths (km): {'NN': 114.03, 'NN+2opt': 110.33, 'UrgentNN': 120.2}
+  stops: DEPOT -> C020 -> C112 -> C018 -> C032 -> C075 -> C004 -> DEPOT  (110.33 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C085 > C088 > C020 > C112 > C018 > C026 > C027 > C096 > C079 > C025 > C022 > C057 > C032 > C047 > C081 > C078 > C043 > C075 > C049 > C100 > C038 > C034 > C066 > C004 > C002 > C098 > C029 > C036 > DEPOT
+    P426 -> C020                6kg  5L prio 4 deadline 20.7h  ETA 06:35h  [ok]
+    P341 -> C112                3kg 12L prio 1 deadline 17.5h  ETA 06:53h  [ok]
+    P317 -> C018               11kg  7L prio 5 deadline 20.9h  ETA 07:06h  [ok]
+    P114 -> C032                2kg  2L prio 3 deadline 20.9h  ETA 07:40h  [ok]
+    P324 -> C075                7kg 15L prio 3 deadline 20.9h  ETA 08:13h  [ok]
+    P264 -> C004               11kg  4L prio 2 deadline 18.2h  ETA 08:50h  [ok]
+
+Trip 29 | Van 15 | depart 05:48h -> back 09:26h | load 37/40 kg, 38/50 L | SwiftScore 199
+  route method: NN   candidate lengths (km): {'NN': 96.75, 'NN+2opt': 96.75, 'UrgentNN': 96.75}
+  stops: DEPOT -> C107 -> C100 -> C038 -> C091 -> C087 -> DEPOT  (96.75 km)
+  full road path: DEPOT > C042 > C107 > C030 > C043 > C059 > C100 > C038 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C091 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C087 > C095 > C103 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P454 -> C107                5kg 10L prio 5 deadline 21.5h  ETA 05:56h  [ok]
+    P153 -> C100                8kg  8L prio 5 deadline 21.1h  ETA 06:20h  [ok]
+    P301 -> C038                8kg  6L prio 4 deadline 21.5h  ETA 06:31h  [ok]
+    P223 -> C091                5kg 12L prio 1 deadline  7.7h  ETA 07:28h  [ok]
+    P005 -> C087               11kg  2L prio 3 deadline 21.0h  ETA 08:37h  [ok]
+
+Trip 30 | Van 1 | depart 06:23h -> back 10:05h | load 36/40 kg, 50/50 L | SwiftScore 189
+  route method: UrgentNN   candidate lengths (km): {'NN': 107.12, 'NN+2opt': 95.68, 'UrgentNN': 95.68}
+  stops: DEPOT -> C035 -> C054 -> C068 -> C071 -> C094 -> C052 -> DEPOT  (95.68 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C100 > C038 > C034 > C035 > C099 > C004 > C002 > C098 > C097 > C062 > C054 > C005 > C056 > C050 > C068 > C071 > C094 > C006 > C065 > C012 > C052 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P052 -> C035                4kg 13L prio 1 deadline 15.2h  ETA 07:10h  [ok]
+    P486 -> C054               11kg 14L prio 3 deadline 21.5h  ETA 07:57h  [ok]
+    P121 -> C068                3kg 10L prio 4 deadline 21.7h  ETA 08:31h  [ok]
+    P214 -> C071                7kg  5L prio 2 deadline 21.8h  ETA 08:41h  [ok]
+    P303 -> C094                1kg  5L prio 2 deadline 21.9h  ETA 08:54h  [ok]
+    P136 -> C052               10kg  3L prio 5 deadline 21.6h  ETA 09:22h  [ok]
+
+Trip 31 | Van 7 | depart 07:07h -> back 11:11h | load 40/40 kg, 49/50 L | SwiftScore 200
+  route method: NN   candidate lengths (km): {'NN': 107.17, 'NN+2opt': 107.17, 'UrgentNN': 111.26}
+  stops: DEPOT -> C042 -> C009 -> C079 -> C037 -> C052 -> C106 -> DEPOT  (107.17 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C037 > C095 > C070 > C046 > C052 > C055 > C031 > C041 > C050 > C068 > C017 > C106 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P004 -> C042               11kg  9L prio 4 deadline 22.5h  ETA 07:13h  [ok]
+    P139 -> C009                6kg  4L prio 2 deadline 22.3h  ETA 07:38h  [ok]
+    P363 -> C079                4kg 15L prio 1 deadline 10.8h  ETA 08:03h  [ok]
+    P419 -> C037                9kg  9L prio 5 deadline 22.0h  ETA 09:12h  [ok]
+    P164 -> C052                6kg  7L prio 1 deadline 21.0h  ETA 09:30h  [ok]
+    P075 -> C106                4kg  5L prio 5 deadline 22.0h  ETA 10:18h  [ok]
+
+Trip 32 | Van 8 | depart 07:43h -> back 11:39h | load 40/40 kg, 39/50 L | SwiftScore 188
+  route method: NN+2opt   candidate lengths (km): {'NN': 115.99, 'NN+2opt': 103.35, 'UrgentNN': 114.32}
+  stops: DEPOT -> C001 -> C095 -> C061 -> C110 -> C078 -> C059 -> DEPOT  (103.35 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C052 > C046 > C070 > C095 > C087 > C101 > C060 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C110 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C059 > C043 > C030 > C042 > DEPOT
+    P248 -> C001                3kg 10L prio 5 deadline 22.9h  ETA 07:56h  [ok]
+    P085 -> C095               11kg  2L prio 3 deadline 22.6h  ETA 08:32h  [ok]
+    P018 -> C061                6kg 10L prio 5 deadline 22.9h  ETA 08:00h  [ok]
+    P265 -> C110               10kg  2L prio 2 deadline 22.3h  ETA 10:20h  [ok]
+    P172 -> C078                3kg 13L prio 1 deadline 21.0h  ETA 10:56h  [ok]
+    P187 -> C059                7kg  2L prio 1 deadline 20.0h  ETA 11:12h  [ok]
+
+Trip 33 | Van 14 | depart 08:29h -> back 12:16h | load 38/40 kg, 46/50 L | SwiftScore 176
+  route method: NN+2opt   candidate lengths (km): {'NN': 104.24, 'NN+2opt': 98.5, 'UrgentNN': 104.24}
+  stops: DEPOT -> C073 -> C066 -> C078 -> C111 -> C103 -> C101 -> DEPOT  (98.50 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C100 > C038 > C034 > C073 > C034 > C066 > C034 > C038 > C100 > C059 > C043 > C078 > C043 > C030 > C107 > C111 > C077 > C058 > C105 > C103 > C095 > C087 > C101 > C087 > C095 > C103 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P438 -> C073               12kg  8L prio 2 deadline 12.3h  ETA 09:14h  [ok]
+    P222 -> C066                5kg 11L prio 4 deadline 23.3h  ETA 09:29h  [ok]
+    P340 -> C078                2kg 10L prio 2 deadline 23.0h  ETA 10:03h  [ok]
+    P017 -> C111                4kg 11L prio 4 deadline 23.1h  ETA 10:29h  [ok]
+    P074 -> C103               12kg  4L prio 3 deadline 22.7h  ETA 10:56h  [ok]
+    P487 -> C101                3kg  2L prio 1 deadline 23.2h  ETA 11:19h  [ok]
+
+Trip 34 | Van 13 | depart 08:32h -> back 12:53h | load 40/40 kg, 46/50 L | SwiftScore 190
+  route method: NN+2opt   candidate lengths (km): {'NN': 143.09, 'NN+2opt': 118.09, 'UrgentNN': 118.09}
+  stops: DEPOT -> C007 -> C009 -> C114 -> C002 -> C055 -> DEPOT  (118.09 km)
+  full road path: DEPOT > C007 > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C112 > C114 > C112 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C059 > C100 > C090 > C002 > C098 > C097 > C062 > C054 > C005 > C056 > C041 > C031 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P465 -> C007                6kg  5L prio 3 deadline 23.9h  ETA 08:36h  [ok]
+    P152 -> C009                5kg 13L prio 5 deadline 23.4h  ETA 09:06h  [ok]
+    P024 -> C114               10kg 15L prio 3 deadline 23.3h  ETA 09:56h  [ok]
+    P442 -> C002               10kg  6L prio 4 deadline 23.8h  ETA 11:24h  [ok]
+    P025 -> C055                9kg  7L prio 3 deadline 23.7h  ETA 12:17h  [ok]
+
+Trip 35 | Van 11 | depart 08:32h -> back 11:53h | load 39/40 kg, 37/50 L | SwiftScore 193
+  route method: NN+2opt   candidate lengths (km): {'NN': 88.41, 'NN+2opt': 85.2, 'UrgentNN': 88.17}
+  stops: DEPOT -> C036 -> C035 -> C034 -> C032 -> C080 -> C089 -> DEPOT  (85.20 km)
+  full road path: DEPOT > C036 > C029 > C098 > C002 > C004 > C099 > C035 > C034 > C038 > C100 > C059 > C043 > C078 > C081 > C047 > C032 > C057 > C022 > C080 > C025 > C109 > C028 > C016 > C086 > C089 > C078 > C043 > C030 > C042 > DEPOT
+    P179 -> C036                2kg  3L prio 5 deadline 24.2h  ETA 08:37h  [ok]
+    P142 -> C035                9kg  6L prio 2 deadline 22.6h  ETA 09:28h  [ok]
+    P262 -> C034                1kg  4L prio 1 deadline 24.6h  ETA 09:42h  [ok]
+    P393 -> C032               10kg  4L prio 4 deadline 24.3h  ETA 10:28h  [ok]
+    P286 -> C080                6kg 12L prio 3 deadline 23.8h  ETA 10:45h  [ok]
+    P319 -> C089               11kg  8L prio 3 deadline 24.0h  ETA 11:18h  [ok]
+
+Trip 36 | Van 12 | depart 08:57h -> back 14:22h | load 38/40 kg, 45/50 L | SwiftScore 174
+  route method: NN+2opt   candidate lengths (km): {'NN': 148.62, 'NN+2opt': 147.67, 'UrgentNN': 163.67}
+  stops: DEPOT -> C097 -> C102 -> C064 -> C020 -> C067 -> C057 -> DEPOT  (147.67 km)
+  full road path: DEPOT > C036 > C029 > C098 > C097 > C062 > C054 > C005 > C056 > C041 > C031 > C055 > C052 > C102 > C046 > C070 > C087 > C101 > C060 > C061 > C064 > C023 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C085 > C088 > C020 > C088 > C085 > C027 > C096 > C110 > C091 > C067 > C080 > C022 > C057 > C032 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P057 -> C097                2kg 14L prio 5 deadline 24.9h  ETA 09:28h  [ok]
+    P414 -> C102                1kg  5L prio 3 deadline 24.9h  ETA 10:12h  [ok]
+    P123 -> C064               12kg  2L prio 2 deadline 20.4h  ETA 10:51h  [ok]
+    P196 -> C020                7kg 10L prio 2 deadline 24.7h  ETA 12:33h  [ok]
+    P082 -> C067                6kg  6L prio 1 deadline 21.9h  ETA 13:15h  [ok]
+    P335 -> C057               10kg  8L prio 3 deadline 24.7h  ETA 13:35h  [ok]
+
+Trip 37 | Van 10 | depart 09:09h -> back 13:30h | load 40/40 kg, 50/50 L | SwiftScore 167
+  route method: NN+2opt   candidate lengths (km): {'NN': 128.15, 'NN+2opt': 118.07, 'UrgentNN': 119.7}
+  stops: DEPOT -> C117 -> C072 -> C054 -> C092 -> C057 -> DEPOT  (118.07 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C115 > C117 > C115 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C062 > C054 > C062 > C097 > C098 > C092 > C002 > C090 > C100 > C059 > C043 > C078 > C081 > C047 > C032 > C057 > C032 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P105 -> C117                3kg 12L prio 2 deadline 24.9h  ETA 10:09h  [ok]
+    P116 -> C072               11kg 10L prio 1 deadline  3.4h  ETA 10:30h  [LATE]
+    P066 -> C054                3kg 15L prio 5 deadline 25.0h  ETA 11:04h  [ok]
+    P427 -> C092                4kg  2L prio 3 deadline 25.0h  ETA 11:35h  [ok]
+    P374 -> C092               10kg  2L prio 2 deadline 25.3h  ETA 11:35h  [ok]
+    P346 -> C057                9kg  9L prio 1 deadline 11.4h  ETA 12:42h  [LATE]
+
+Trip 38 | Van 6 | depart 09:18h -> back 13:19h | load 40/40 kg, 35/50 L | SwiftScore 180
+  route method: NN+2opt   candidate lengths (km): {'NN': 112.94, 'NN+2opt': 108.2, 'UrgentNN': 112.94}
+  stops: DEPOT -> C031 -> C071 -> C101 -> C070 -> C110 -> DEPOT  (108.20 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C041 > C050 > C003 > C071 > C094 > C006 > C065 > C037 > C101 > C087 > C070 > C095 > C103 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C110 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P050 -> C031                5kg 10L prio 1 deadline 24.8h  ETA 09:44h  [ok]
+    P388 -> C071               10kg  6L prio 5 deadline 25.9h  ETA 10:13h  [ok]
+    P244 -> C101                8kg  9L prio 3 deadline 25.8h  ETA 10:57h  [ok]
+    P216 -> C070                6kg  1L prio 3 deadline 26.0h  ETA 11:15h  [ok]
+    P132 -> C110               11kg  9L prio 5 deadline 25.4h  ETA 12:24h  [ok]
+
+Trip 39 | Van 5 | depart 09:20h -> back 13:21h | load 39/40 kg, 48/50 L | SwiftScore 202
+  route method: NN+2opt   candidate lengths (km): {'NN': 122.08, 'NN+2opt': 105.28, 'UrgentNN': 122.08}
+  stops: DEPOT -> C102 -> C048 -> C028 -> C091 -> C081 -> C034 -> DEPOT  (105.28 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C052 > C102 > C046 > C070 > C095 > C103 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C091 > C079 > C025 > C022 > C069 > C047 > C081 > C078 > C043 > C059 > C100 > C038 > C034 > C038 > C100 > C059 > C043 > C030 > C042 > DEPOT
+    P067 -> C102                7kg  2L prio 5 deadline 26.4h  ETA 09:58h  [ok]
+    P275 -> C048                4kg  7L prio 4 deadline 26.1h  ETA 10:22h  [ok]
+    P272 -> C028               12kg 11L prio 4 deadline 25.9h  ETA 11:09h  [ok]
+    P327 -> C091                3kg 12L prio 1 deadline 24.9h  ETA 11:27h  [ok]
+    P032 -> C081               12kg  1L prio 2 deadline 24.1h  ETA 12:01h  [ok]
+    P371 -> C034                1kg 15L prio 3 deadline 26.1h  ETA 12:37h  [ok]
+
+Trip 40 | Van 9 | depart 09:21h -> back 13:07h | load 40/40 kg, 45/50 L | SwiftScore 206
+  route method: NN+2opt   candidate lengths (km): {'NN': 104.17, 'NN+2opt': 97.92, 'UrgentNN': 102.75}
+  stops: DEPOT -> C118 -> C106 -> C051 -> C041 -> C025 -> C042 -> DEPOT  (97.92 km)
+  full road path: DEPOT > C039 > C001 > C005 > C054 > C062 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C051 > C017 > C068 > C050 > C041 > C001 > C083 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C025 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P370 -> C118               11kg  5L prio 1 deadline  8.4h  ETA 09:59h  [LATE]
+    P226 -> C106                6kg 13L prio 5 deadline 26.6h  ETA 10:25h  [ok]
+    P130 -> C051                9kg  4L prio 2 deadline 26.2h  ETA 10:32h  [ok]
+    P434 -> C041                1kg  7L prio 2 deadline 26.5h  ETA 11:06h  [ok]
+    P174 -> C025                3kg 11L prio 5 deadline 26.5h  ETA 12:11h  [ok]
+    P367 -> C042               10kg  5L prio 4 deadline 26.6h  ETA 12:56h  [ok]
+
+Trip 41 | Van 2 | depart 09:30h -> back 13:59h | load 36/40 kg, 46/50 L | SwiftScore 212
+  route method: NN+2opt   candidate lengths (km): {'NN': 132.63, 'NN+2opt': 119.3, 'UrgentNN': 121.34}
+  stops: DEPOT -> C018 -> C067 -> C032 -> C014 -> C034 -> C008 -> DEPOT  (119.30 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C026 > C027 > C096 > C110 > C091 > C067 > C080 > C022 > C057 > C032 > C047 > C081 > C078 > C043 > C059 > C100 > C014 > C113 > C034 > C038 > C090 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C013 > C118 > C082 > C062 > C054 > C005 > C001 > C039 > DEPOT
+    P108 -> C018                4kg  2L prio 3 deadline 27.4h  ETA 10:28h  [ok]
+    P131 -> C067                2kg 13L prio 2 deadline 26.9h  ETA 10:55h  [ok]
+    P456 -> C032                6kg 14L prio 2 deadline 26.4h  ETA 11:21h  [ok]
+    P352 -> C014                6kg  6L prio 4 deadline 26.7h  ETA 12:01h  [ok]
+    P360 -> C034                8kg 10L prio 4 deadline 27.5h  ETA 12:13h  [ok]
+    P084 -> C008               10kg  1L prio 5 deadline 27.3h  ETA 13:08h  [ok]
+
+Trip 42 | Van 3 | depart 09:33h -> back 13:21h | load 40/40 kg, 50/50 L | SwiftScore 192
+  route method: NN+2opt   candidate lengths (km): {'NN': 106.42, 'NN+2opt': 99.0, 'UrgentNN': 100.75}
+  stops: DEPOT -> C049 -> C078 -> C027 -> C046 -> C102 -> C006 -> DEPOT  (99.00 km)
+  full road path: DEPOT > C036 > C029 > C075 > C049 > C075 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C070 > C046 > C102 > C012 > C065 > C006 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P204 -> C049                7kg  1L prio 2 deadline 28.4h  ETA 09:57h  [ok]
+    P035 -> C078                2kg  2L prio 1 deadline 28.4h  ETA 10:18h  [ok]
+    P231 -> C027               11kg  8L prio 5 deadline 27.9h  ETA 10:57h  [ok]
+    P012 -> C046                9kg 11L prio 3 deadline 27.5h  ETA 12:12h  [ok]
+    P217 -> C102                8kg 13L prio 5 deadline 28.4h  ETA 12:19h  [ok]
+    P351 -> C006                3kg 15L prio 2 deadline 27.4h  ETA 12:38h  [ok]
+
+Trip 43 | Van 15 | depart 09:41h -> back 13:59h | load 39/40 kg, 36/50 L | SwiftScore 212
+  route method: NN+2opt   candidate lengths (km): {'NN': 135.82, 'NN+2opt': 114.14, 'UrgentNN': 126.44}
+  stops: DEPOT -> C050 -> C044 -> C082 -> C075 -> C080 -> C040 -> DEPOT  (114.14 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C044 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C097 > C098 > C029 > C075 > C043 > C078 > C081 > C047 > C069 > C022 > C080 > C040 > C080 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P399 -> C050                6kg  3L prio 3 deadline 28.6h  ETA 10:04h  [ok]
+    P257 -> C044               12kg  6L prio 3 deadline 25.9h  ETA 10:45h  [ok]
+    P245 -> C082                5kg  7L prio 5 deadline 28.5h  ETA 11:28h  [ok]
+    P249 -> C075                4kg  9L prio 5 deadline 29.0h  ETA 12:05h  [ok]
+    P321 -> C080                6kg  6L prio 3 deadline 27.8h  ETA 12:49h  [ok]
+    P182 -> C040                6kg  5L prio 1 deadline 28.8h  ETA 13:00h  [ok]
+
+Trip 44 | Van 4 | depart 09:49h -> back 13:54h | load 40/40 kg, 49/50 L | SwiftScore 205
+  route method: NN+2opt   candidate lengths (km): {'NN': 107.67, 'NN+2opt': 107.66, 'UrgentNN': 109.24}
+  stops: DEPOT -> C106 -> C053 -> C051 -> C027 -> C018 -> C076 -> DEPOT  (107.66 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C051 > C017 > C068 > C050 > C041 > C001 > C083 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C076 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P458 -> C106                2kg 15L prio 5 deadline 29.8h  ETA 10:37h  [ok]
+    P093 -> C053                4kg  3L prio 3 deadline 29.3h  ETA 10:46h  [ok]
+    P166 -> C051                3kg  1L prio 3 deadline 29.3h  ETA 10:54h  [ok]
+    P039 -> C027                9kg  4L prio 1 deadline 17.4h  ETA 12:35h  [ok]
+    P129 -> C027                3kg 13L prio 3 deadline 29.3h  ETA 12:35h  [ok]
+    P038 -> C018                8kg  1L prio 1 deadline 29.1h  ETA 12:45h  [ok]
+    P270 -> C076               11kg 12L prio 3 deadline 29.8h  ETA 12:51h  [ok]
+
+Trip 45 | Van 1 | depart 10:20h -> back 14:39h | load 40/40 kg, 42/50 L | SwiftScore 215
+  route method: NN+2opt   candidate lengths (km): {'NN': 123.82, 'NN+2opt': 114.94, 'UrgentNN': 134.0}
+  stops: DEPOT -> C039 -> C017 -> C044 -> C035 -> C116 -> C019 -> DEPOT  (114.94 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C044 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C097 > C098 > C002 > C004 > C099 > C035 > C034 > C038 > C100 > C116 > C059 > C043 > C078 > C086 > C016 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P086 -> C039                2kg  6L prio 4 deadline 30.0h  ETA 10:28h  [ok]
+    P056 -> C017                9kg  3L prio 4 deadline 30.4h  ETA 11:08h  [ok]
+    P127 -> C044                6kg  7L prio 3 deadline 30.5h  ETA 11:28h  [ok]
+    P253 -> C035                9kg  5L prio 3 deadline 30.3h  ETA 12:51h  [ok]
+    P235 -> C116               10kg  6L prio 1 deadline 10.9h  ETA 13:24h  [LATE]
+    P496 -> C019                4kg 15L prio 5 deadline 30.0h  ETA 14:03h  [ok]
+
+Trip 46 | Van 7 | depart 11:26h -> back 15:05h | load 40/40 kg, 28/50 L | SwiftScore 210
+  route method: NN   candidate lengths (km): {'NN': 96.83, 'NN+2opt': 96.83, 'UrgentNN': 96.83}
+  stops: DEPOT -> C043 -> C035 -> C063 -> C044 -> C071 -> DEPOT  (96.83 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C100 > C038 > C034 > C035 > C099 > C004 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C053 > C044 > C053 > C106 > C017 > C068 > C071 > C003 > C050 > C041 > C001 > C039 > DEPOT
+    P441 -> C043               12kg 14L prio 4 deadline 30.6h  ETA 11:43h  [ok]
+    P413 -> C035                6kg  4L prio 3 deadline 30.6h  ETA 12:18h  [ok]
+    P095 -> C063                2kg  1L prio 5 deadline 31.1h  ETA 13:21h  [ok]
+    P349 -> C044                9kg  2L prio 3 deadline 31.1h  ETA 13:45h  [ok]
+    P100 -> C071               11kg  7L prio 5 deadline 31.0h  ETA 14:20h  [ok]
+
+Trip 47 | Van 8 | depart 11:54h -> back 16:19h | load 37/40 kg, 50/50 L | SwiftScore 176
+  route method: NN+2opt   candidate lengths (km): {'NN': 126.55, 'NN+2opt': 117.14, 'UrgentNN': 128.03}
+  stops: DEPOT -> C056 -> C005 -> C113 -> C067 -> C112 -> C107 -> DEPOT  (117.14 km)
+  full road path: DEPOT > C039 > C001 > C041 > C056 > C005 > C054 > C062 > C097 > C098 > C002 > C090 > C038 > C034 > C113 > C014 > C100 > C059 > C043 > C078 > C081 > C047 > C069 > C022 > C080 > C067 > C091 > C110 > C096 > C027 > C026 > C018 > C112 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C107 > C042 > DEPOT
+    P304 -> C056                5kg  8L prio 1 deadline 31.3h  ETA 12:17h  [ok]
+    P332 -> C005               12kg  9L prio 2 deadline 22.8h  ETA 12:29h  [ok]
+    P293 -> C113                4kg  4L prio 3 deadline 31.4h  ETA 13:23h  [ok]
+    P107 -> C067               11kg 15L prio 2 deadline 11.5h  ETA 14:27h  [LATE]
+    P021 -> C112                4kg  1L prio 5 deadline 31.2h  ETA 15:02h  [ok]
+    P404 -> C107                1kg 13L prio 3 deadline 31.5h  ETA 16:05h  [ok]
+
+Trip 48 | Van 11 | depart 12:08h -> back 16:24h | load 35/40 kg, 45/50 L | SwiftScore 175
+  route method: NN   candidate lengths (km): {'NN': 115.92, 'NN+2opt': 115.92, 'UrgentNN': 118.76}
+  stops: DEPOT -> C024 -> C066 -> C022 -> C085 -> C048 -> DEPOT  (115.92 km)
+  full road path: DEPOT > C039 > C001 > C005 > C054 > C024 > C097 > C098 > C002 > C004 > C066 > C034 > C038 > C100 > C059 > C043 > C078 > C081 > C047 > C069 > C022 > C025 > C079 > C096 > C027 > C085 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P092 -> C024                3kg 15L prio 4 deadline 32.2h  ETA 12:36h  [ok]
+    P380 -> C066                5kg 11L prio 5 deadline 31.8h  ETA 13:18h  [ok]
+    P220 -> C022                8kg  7L prio 3 deadline 31.8h  ETA 14:13h  [ok]
+    P295 -> C085               12kg  4L prio 1 deadline  7.5h  ETA 14:39h  [LATE]
+    P422 -> C048                7kg  8L prio 3 deadline 32.1h  ETA 15:46h  [ok]
+
+Trip 49 | Van 14 | depart 12:31h -> back 16:24h | load 39/40 kg, 49/50 L | SwiftScore 197
+  route method: NN   candidate lengths (km): {'NN': 101.61, 'NN+2opt': 101.61, 'UrgentNN': 101.78}
+  stops: DEPOT -> C119 -> C019 -> C110 -> C027 -> C098 -> C104 -> DEPOT  (101.61 km)
+  full road path: DEPOT > C039 > C083 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C110 > C096 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C075 > C029 > C098 > C097 > C082 > C118 > C104 > C118 > C082 > C062 > C054 > C005 > C001 > C039 > DEPOT
+    P310 -> C119                8kg  5L prio 5 deadline 32.6h  ETA 12:48h  [ok]
+    P331 -> C019                5kg  7L prio 4 deadline 32.4h  ETA 13:18h  [ok]
+    P498 -> C110               10kg  6L prio 1 deadline 11.3h  ETA 13:41h  [LATE]
+    P362 -> C027                1kg 11L prio 3 deadline 32.6h  ETA 13:54h  [ok]
+    P463 -> C098                3kg  9L prio 3 deadline 32.3h  ETA 15:07h  [ok]
+    P259 -> C104               12kg 11L prio 2 deadline 16.1h  ETA 15:35h  [ok]
+
+Trip 50 | Van 13 | depart 13:08h -> back 16:45h | load 40/40 kg, 50/50 L | SwiftScore 146
+  route method: NN   candidate lengths (km): {'NN': 93.64, 'NN+2opt': 93.64, 'UrgentNN': 97.55}
+  stops: DEPOT -> C030 -> C081 -> C049 -> C099 -> C012 -> C102 -> DEPOT  (93.64 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C081 > C078 > C043 > C075 > C049 > C100 > C038 > C034 > C066 > C099 > C004 > C002 > C098 > C097 > C062 > C054 > C005 > C056 > C041 > C031 > C055 > C012 > C102 > C052 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P443 -> C030                6kg 15L prio 3 deadline 32.6h  ETA 13:18h  [ok]
+    P060 -> C081                7kg  4L prio 5 deadline 32.7h  ETA 13:41h  [ok]
+    P055 -> C049                1kg 14L prio 2 deadline 32.9h  ETA 14:07h  [ok]
+    P200 -> C099               10kg  6L prio 1 deadline 14.2h  ETA 14:39h  [LATE]
+    P160 -> C012               11kg  6L prio 1 deadline 14.1h  ETA 15:55h  [LATE]
+    P271 -> C102                5kg  5L prio 1 deadline 32.7h  ETA 16:03h  [ok]
+
+Trip 51 | Van 9 | depart 13:22h -> back 18:05h | load 40/40 kg, 49/50 L | SwiftScore 182
+  route method: NN   candidate lengths (km): {'NN': 126.58, 'NN+2opt': 126.58, 'UrgentNN': 126.58}
+  stops: DEPOT -> C030 -> C081 -> C080 -> C114 -> C031 -> C072 -> DEPOT  (126.58 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C081 > C047 > C069 > C022 > C080 > C025 > C079 > C096 > C027 > C026 > C018 > C112 > C114 > C112 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C119 > C083 > C001 > C041 > C031 > C041 > C050 > C068 > C017 > C072 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P490 -> C030                1kg 15L prio 1 deadline 32.1h  ETA 13:33h  [ok]
+    P211 -> C081                7kg 11L prio 3 deadline 33.3h  ETA 13:55h  [ok]
+    P150 -> C080               11kg  3L prio 5 deadline 33.8h  ETA 14:20h  [ok]
+    P180 -> C114                9kg  4L prio 2 deadline 33.8h  ETA 14:59h  [ok]
+    P279 -> C031                1kg 12L prio 5 deadline 34.0h  ETA 16:35h  [ok]
+    P394 -> C072               11kg  4L prio 1 deadline 24.9h  ETA 17:12h  [ok]
+
+Trip 52 | Van 6 | depart 13:34h -> back 17:19h | load 39/40 kg, 47/50 L | SwiftScore 122
+  route method: NN+2opt   candidate lengths (km): {'NN': 105.01, 'NN+2opt': 97.62, 'UrgentNN': 99.3}
+  stops: DEPOT -> C010 -> C047 -> C086 -> C089 -> C093 -> C070 -> DEPOT  (97.62 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C116 > C010 > C081 > C047 > C081 > C078 > C086 > C089 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C061 > C093 > C060 > C101 > C087 > C070 > C046 > C052 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P417 -> C010                4kg 15L prio 1 deadline 34.9h  ETA 14:08h  [ok]
+    P358 -> C047                9kg  3L prio 1 deadline 26.1h  ETA 14:28h  [ok]
+    P181 -> C086                6kg  2L prio 2 deadline 34.4h  ETA 14:51h  [ok]
+    P494 -> C089               10kg  6L prio 3 deadline 34.1h  ETA 14:59h  [ok]
+    P087 -> C093                3kg  7L prio 2 deadline 34.9h  ETA 16:05h  [ok]
+    P232 -> C070                7kg 14L prio 2 deadline 32.3h  ETA 16:32h  [ok]
+
+Trip 53 | Van 5 | depart 13:36h -> back 17:49h | load 40/40 kg, 44/50 L | SwiftScore 191
+  route method: NN   candidate lengths (km): {'NN': 113.96, 'NN+2opt': 113.96, 'UrgentNN': 128.36}
+  stops: DEPOT -> C083 -> C056 -> C093 -> C025 -> C038 -> DEPOT  (113.96 km)
+  full road path: DEPOT > C039 > C083 > C001 > C041 > C056 > C041 > C031 > C055 > C052 > C046 > C070 > C087 > C101 > C060 > C093 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C025 > C022 > C069 > C047 > C081 > C078 > C043 > C059 > C100 > C038 > C100 > C059 > C043 > C030 > C042 > DEPOT
+    P101 -> C083                8kg 10L prio 2 deadline 34.8h  ETA 13:47h  [ok]
+    P077 -> C056                6kg  4L prio 5 deadline 35.4h  ETA 14:08h  [ok]
+    P431 -> C093               11kg 10L prio 4 deadline 35.3h  ETA 14:59h  [ok]
+    P096 -> C025                3kg  6L prio 5 deadline 35.3h  ETA 16:19h  [ok]
+    P470 -> C038               12kg 14L prio 2 deadline 20.8h  ETA 17:11h  [ok]
+
+Trip 54 | Van 3 | depart 13:36h -> back 19:33h | load 39/40 kg, 49/50 L | SwiftScore 172
+  route method: NN+2opt   candidate lengths (km): {'NN': 198.45, 'NN+2opt': 163.24, 'UrgentNN': 163.24}
+  stops: DEPOT -> C098 -> C044 -> C094 -> C037 -> C064 -> C020 -> DEPOT  (163.24 km)
+  full road path: DEPOT > C036 > C029 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C053 > C044 > C053 > C106 > C017 > C068 > C071 > C094 > C006 > C065 > C037 > C101 > C060 > C061 > C064 > C023 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C085 > C088 > C020 > C088 > C085 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P169 -> C098                3kg 11L prio 4 deadline 35.8h  ETA 13:59h  [ok]
+    P225 -> C044               10kg  4L prio 1 deadline 32.7h  ETA 14:53h  [ok]
+    P198 -> C094                7kg 15L prio 2 deadline 35.0h  ETA 15:37h  [ok]
+    P106 -> C037               11kg  6L prio 3 deadline 36.0h  ETA 16:05h  [ok]
+    P305 -> C064                2kg 10L prio 3 deadline 35.8h  ETA 16:34h  [ok]
+    P049 -> C020                6kg  3L prio 3 deadline 35.9h  ETA 18:16h  [ok]
+
+Trip 55 | Van 10 | depart 13:45h -> back 17:02h | load 37/40 kg, 49/50 L | SwiftScore 163
+  route method: NN+2opt   candidate lengths (km): {'NN': 88.14, 'NN+2opt': 86.05, 'UrgentNN': 88.14}
+  stops: DEPOT -> C043 -> C096 -> C109 -> C009 -> C094 -> DEPOT  (86.05 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C119 > C083 > C001 > C041 > C050 > C003 > C094 > C003 > C050 > C041 > C001 > C039 > DEPOT
+    P201 -> C043                5kg  8L prio 1 deadline 35.3h  ETA 14:02h  [ok]
+    P102 -> C096               10kg 10L prio 5 deadline 36.1h  ETA 14:43h  [ok]
+    P284 -> C096                1kg  6L prio 1 deadline 36.2h  ETA 14:43h  [ok]
+    P354 -> C109                1kg 11L prio 5 deadline 36.3h  ETA 14:57h  [ok]
+    P416 -> C009                9kg  8L prio 2 deadline 36.4h  ETA 15:17h  [ok]
+    P485 -> C094               11kg  6L prio 1 deadline 16.7h  ETA 16:19h  [ok]
+
+Trip 56 | Van 4 | depart 14:09h -> back 17:00h | load 35/40 kg, 49/50 L | SwiftScore 140
+  route method: NN+2opt   candidate lengths (km): {'NN': 114.89, 'NN+2opt': 102.8, 'UrgentNN': 114.89}
+  stops: DEPOT -> C027 -> C009 -> C015 -> C041 -> C056 -> DEPOT  (102.80 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C061 > C015 > C093 > C060 > C101 > C087 > C070 > C046 > C052 > C055 > C031 > C041 > C056 > C041 > C001 > C039 > DEPOT
+    P110 -> C027                4kg  9L prio 4 deadline 36.9h  ETA 15:02h  [ok]
+    P099 -> C009               12kg  1L prio 2 deadline 37.2h  ETA 15:33h  [ok]
+    P203 -> C015               12kg 14L prio 3 deadline 37.3h  ETA 16:33h  [ok]
+    P140 -> C041                1kg 10L prio 1 deadline 36.8h  ETA 17:25h  [ok]
+    P030 -> C056                6kg 15L prio 3 deadline 36.5h  ETA 17:32h  [ok]
+
+Trip 57 | Van 2 | depart 14:14h -> back 17:14h | load 40/40 kg, 49/50 L | SwiftScore 132
+  route method: NN   candidate lengths (km): {'NN': 75.09, 'NN+2opt': 75.09, 'UrgentNN': 87.32}
+  stops: DEPOT -> C056 -> C031 -> C105 -> C009 -> C022 -> C047 -> DEPOT  (75.09 km)
+  full road path: DEPOT > C039 > C001 > C041 > C056 > C041 > C031 > C055 > C052 > C046 > C070 > C095 > C103 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C069 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P094 -> C056                9kg 15L prio 2 deadline 33.2h  ETA 14:36h  [ok]
+    P474 -> C031                8kg  6L prio 2 deadline 37.4h  ETA 14:49h  [ok]
+    P480 -> C105                6kg 15L prio 1 deadline 29.2h  ETA 15:24h  [ok]
+    P290 -> C009                6kg  7L prio 1 deadline 37.4h  ETA 15:56h  [ok]
+    P382 -> C022                5kg  1L prio 4 deadline 37.5h  ETA 16:20h  [ok]
+    P250 -> C047                6kg  5L prio 2 deadline 37.3h  ETA 16:35h  [ok]
+
+Trip 58 | Van 15 | depart 14:14h -> back 18:39h | load 40/40 kg, 45/50 L | SwiftScore 161
+  route method: NN+2opt   candidate lengths (km): {'NN': 137.76, 'NN+2opt': 119.67, 'UrgentNN': 138.91}
+  stops: DEPOT -> C112 -> C047 -> C100 -> C099 -> C104 -> DEPOT  (119.67 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C112 > C018 > C026 > C027 > C096 > C079 > C025 > C022 > C069 > C047 > C081 > C078 > C043 > C059 > C100 > C038 > C034 > C066 > C099 > C004 > C002 > C098 > C097 > C082 > C118 > C104 > C118 > C082 > C062 > C054 > C005 > C001 > C039 > DEPOT
+    P429 -> C112                9kg 15L prio 1 deadline 19.4h  ETA 15:19h  [ok]
+    P165 -> C047                6kg  2L prio 3 deadline 37.8h  ETA 16:02h  [ok]
+    P294 -> C100               11kg 12L prio 5 deadline 37.8h  ETA 16:34h  [ok]
+    P418 -> C099                5kg  4L prio 4 deadline 37.8h  ETA 16:58h  [ok]
+    P397 -> C104                9kg 12L prio 2 deadline 33.9h  ETA 17:50h  [ok]
+
+Trip 59 | Van 12 | depart 14:37h -> back 19:01h | load 40/40 kg, 49/50 L | SwiftScore 154
+  route method: NN+2opt   candidate lengths (km): {'NN': 137.74, 'NN+2opt': 114.32, 'UrgentNN': 139.08}
+  stops: DEPOT -> C049 -> C066 -> C098 -> C063 -> C056 -> C011 -> C060 -> DEPOT  (114.32 km)
+  full road path: DEPOT > C036 > C029 > C075 > C049 > C100 > C038 > C034 > C066 > C004 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C017 > C068 > C050 > C056 > C011 > C041 > C031 > C055 > C052 > C046 > C070 > C087 > C101 > C060 > C101 > C087 > C095 > C103 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P068 -> C049                1kg 10L prio 1 deadline 38.4h  ETA 15:01h  [ok]
+    P425 -> C066                5kg  7L prio 4 deadline 38.2h  ETA 15:28h  [ok]
+    P122 -> C098                8kg  7L prio 3 deadline 38.0h  ETA 15:56h  [ok]
+    P278 -> C063                9kg  1L prio 1 deadline 37.5h  ETA 16:31h  [ok]
+    P258 -> C056                7kg 14L prio 1 deadline 30.3h  ETA 17:08h  [ok]
+    P387 -> C011                6kg  3L prio 3 deadline 38.2h  ETA 17:15h  [ok]
+    P391 -> C060                4kg  7L prio 1 deadline 37.9h  ETA 17:59h  [ok]
+
+Trip 60 | Van 1 | depart 14:54h -> back 18:08h | load 35/40 kg, 50/50 L | SwiftScore 188
+  route method: NN   candidate lengths (km): {'NN': 86.64, 'NN+2opt': 86.64, 'UrgentNN': 86.64}
+  stops: DEPOT -> C055 -> C108 -> C016 -> C084 -> DEPOT  (86.64 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C052 > C046 > C070 > C095 > C103 > C048 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C016 > C028 > C069 > C057 > C084 > C032 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P229 -> C055                9kg 10L prio 4 deadline 38.6h  ETA 15:25h  [ok]
+    P300 -> C108               10kg 14L prio 4 deadline 38.6h  ETA 16:04h  [ok]
+    P285 -> C016                8kg 11L prio 5 deadline 38.6h  ETA 16:57h  [ok]
+    P489 -> C084                8kg 15L prio 5 deadline 38.5h  ETA 17:21h  [ok]
+
+Trip 61 | Van 7 | depart 15:20h -> back 19:58h | load 40/40 kg, 47/50 L | SwiftScore 212
+  route method: NN+2opt   candidate lengths (km): {'NN': 131.54, 'NN+2opt': 126.56, 'UrgentNN': 126.56}
+  stops: DEPOT -> C074 -> C096 -> C027 -> C075 -> C013 -> DEPOT  (126.56 km)
+  full road path: DEPOT > C042 > C111 > C077 > C058 > C105 > C048 > C108 > C074 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C075 > C029 > C098 > C097 > C082 > C118 > C013 > C118 > C082 > C062 > C054 > C005 > C001 > C039 > DEPOT
+    P475 -> C074               11kg 14L prio 4 deadline 38.9h  ETA 16:11h  [ok]
+    P144 -> C096                1kg  5L prio 2 deadline 38.5h  ETA 17:28h  [ok]
+    P207 -> C027                1kg  3L prio 5 deadline 38.8h  ETA 17:36h  [ok]
+    P297 -> C027               10kg  4L prio 4 deadline 38.9h  ETA 17:36h  [ok]
+    P306 -> C075                7kg 15L prio 4 deadline 38.6h  ETA 18:28h  [ok]
+    P460 -> C013               10kg  6L prio 1 deadline 30.2h  ETA 19:13h  [ok]
+
+Trip 62 | Van 8 | depart 16:34h -> back 21:27h | load 40/40 kg, 49/50 L | SwiftScore 157
+  route method: NN+2opt   candidate lengths (km): {'NN': 146.92, 'NN+2opt': 131.92, 'UrgentNN': 146.92}
+  stops: DEPOT -> C059 -> C096 -> C076 -> C060 -> C003 -> C017 -> DEPOT  (131.92 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C076 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C087 > C101 > C060 > C101 > C037 > C065 > C006 > C094 > C003 > C071 > C068 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P408 -> C059                9kg 11L prio 2 deadline 39.2h  ETA 16:56h  [ok]
+    P202 -> C096                5kg 12L prio 2 deadline 39.2h  ETA 17:43h  [ok]
+    P334 -> C076                2kg 12L prio 1 deadline 38.4h  ETA 17:57h  [ok]
+    P289 -> C060                1kg  4L prio 1 deadline 39.2h  ETA 19:28h  [ok]
+    P135 -> C003               11kg  7L prio 5 deadline 39.2h  ETA 20:14h  [ok]
+    P088 -> C017               12kg  3L prio 4 deadline 39.3h  ETA 20:39h  [ok]
+
+Trip 63 | Van 14 | depart 16:39h -> back 20:28h | load 39/40 kg, 50/50 L | SwiftScore 137
+  route method: NN+2opt   candidate lengths (km): {'NN': 127.14, 'NN+2opt': 99.35, 'UrgentNN': 114.82}
+  stops: DEPOT -> C005 -> C111 -> C009 -> C020 -> C059 -> C049 -> DEPOT  (99.35 km)
+  full road path: DEPOT > C039 > C001 > C005 > C001 > C083 > C119 > C111 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C085 > C088 > C020 > C088 > C085 > C027 > C096 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C059 > C049 > C075 > C029 > C036 > DEPOT
+    P307 -> C005               11kg 11L prio 2 deadline 37.3h  ETA 16:58h  [ok]
+    P007 -> C111               12kg 11L prio 4 deadline 39.5h  ETA 17:29h  [ok]
+    P015 -> C009                3kg  2L prio 1 deadline 39.2h  ETA 17:47h  [ok]
+    P037 -> C020                7kg  1L prio 1 deadline 39.4h  ETA 18:38h  [ok]
+    P403 -> C059                3kg 13L prio 2 deadline 39.4h  ETA 19:47h  [ok]
+    P125 -> C049                3kg 12L prio 3 deadline 39.6h  ETA 19:59h  [ok]
+
+Trip 64 | Van 11 | depart 16:39h -> back 19:57h | load 40/40 kg, 43/50 L | SwiftScore 166
+  route method: NN+2opt   candidate lengths (km): {'NN': 92.37, 'NN+2opt': 86.33, 'UrgentNN': 86.33}
+  stops: DEPOT -> C005 -> C101 -> C074 -> C058 -> C081 -> DEPOT  (86.33 km)
+  full road path: DEPOT > C039 > C001 > C005 > C056 > C041 > C031 > C055 > C052 > C046 > C070 > C087 > C101 > C060 > C061 > C074 > C108 > C048 > C105 > C058 > C077 > C111 > C107 > C030 > C043 > C078 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P260 -> C005                5kg  3L prio 5 deadline 39.9h  ETA 16:58h  [ok]
+    P365 -> C101               12kg 12L prio 2 deadline 24.4h  ETA 17:47h  [ok]
+    P001 -> C074                3kg 11L prio 2 deadline 39.6h  ETA 18:10h  [ok]
+    P449 -> C058               12kg  2L prio 4 deadline 40.0h  ETA 18:43h  [ok]
+    P308 -> C081                8kg 15L prio 3 deadline 39.9h  ETA 19:24h  [ok]
+
+Trip 65 | Van 13 | depart 17:00h -> back 20:48h | load 40/40 kg, 40/50 L | SwiftScore 137
+  route method: NN+2opt   candidate lengths (km): {'NN': 115.21, 'NN+2opt': 103.85, 'UrgentNN': 115.21}
+  stops: DEPOT -> C050 -> C117 -> C104 -> C084 -> DEPOT  (103.85 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C115 > C117 > C115 > C053 > C106 > C072 > C063 > C104 > C118 > C082 > C097 > C098 > C029 > C075 > C043 > C078 > C081 > C047 > C032 > C084 > C032 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P350 -> C050                7kg 15L prio 1 deadline 31.5h  ETA 17:24h  [ok]
+    P029 -> C117               10kg  3L prio 3 deadline 40.2h  ETA 18:06h  [ok]
+    P386 -> C104                9kg 12L prio 1 deadline 32.0h  ETA 18:39h  [ok]
+    P206 -> C104                6kg  9L prio 5 deadline 40.6h  ETA 18:39h  [ok]
+    P219 -> C084                8kg  1L prio 3 deadline 40.4h  ETA 20:01h  [ok]
+
+Trip 66 | Van 10 | depart 17:17h -> back 20:21h | load 40/40 kg, 48/50 L | SwiftScore 186
+  route method: NN   candidate lengths (km): {'NN': 79.64, 'NN+2opt': 79.64, 'UrgentNN': 82.02}
+  stops: DEPOT -> C081 -> C047 -> C057 -> C068 -> C071 -> DEPOT  (79.64 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C081 > C047 > C032 > C057 > C069 > C028 > C019 > C009 > C021 > C077 > C119 > C083 > C001 > C041 > C050 > C068 > C071 > C003 > C050 > C041 > C001 > C039 > DEPOT
+    P353 -> C081                7kg 14L prio 4 deadline 40.6h  ETA 17:45h  [ok]
+    P014 -> C047               11kg 12L prio 5 deadline 41.2h  ETA 17:56h  [ok]
+    P069 -> C057                8kg  4L prio 5 deadline 41.2h  ETA 18:09h  [ok]
+    P183 -> C068                7kg 12L prio 1 deadline 37.7h  ETA 19:26h  [ok]
+    P117 -> C071                7kg  6L prio 3 deadline 41.1h  ETA 19:37h  [ok]
+
+Trip 67 | Van 2 | depart 17:29h -> back 21:13h | load 39/40 kg, 48/50 L | SwiftScore 147
+  route method: NN+2opt   candidate lengths (km): {'NN': 107.09, 'NN+2opt': 99.63, 'UrgentNN': 110.66}
+  stops: DEPOT -> C100 -> C080 -> C079 -> C009 -> C061 -> DEPOT  (99.63 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C100 > C059 > C043 > C078 > C081 > C047 > C069 > C022 > C080 > C025 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P058 -> C100                4kg 14L prio 4 deadline 41.4h  ETA 17:56h  [ok]
+    P026 -> C080                8kg  7L prio 1 deadline 36.9h  ETA 18:41h  [ok]
+    P484 -> C079                8kg 15L prio 3 deadline 41.5h  ETA 18:54h  [ok]
+    P091 -> C009                7kg  9L prio 5 deadline 41.4h  ETA 19:18h  [ok]
+    P471 -> C061               12kg  3L prio 1 deadline 24.6h  ETA 20:15h  [ok]
+
+Trip 68 | Van 6 | depart 17:34h -> back 20:34h | load 40/40 kg, 50/50 L | SwiftScore 126
+  route method: NN   candidate lengths (km): {'NN': 80.03, 'NN+2opt': 80.03, 'UrgentNN': 90.95}
+  stops: DEPOT -> C043 -> C089 -> C076 -> C011 -> DEPOT  (80.03 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C089 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C076 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C119 > C083 > C001 > C041 > C011 > C041 > C001 > C039 > DEPOT
+    P328 -> C043               11kg 13L prio 5 deadline 41.6h  ETA 17:51h  [ok]
+    P230 -> C089               11kg 12L prio 2 deadline 35.1h  ETA 18:09h  [ok]
+    P423 -> C076               10kg 15L prio 2 deadline 36.2h  ETA 18:50h  [ok]
+    P291 -> C011                8kg 10L prio 3 deadline 41.9h  ETA 20:08h  [ok]
+
+Trip 69 | Van 5 | depart 18:04h -> back 21:33h | load 40/40 kg, 49/50 L | SwiftScore 206
+  route method: NN+2opt   candidate lengths (km): {'NN': 92.4, 'NN+2opt': 89.67, 'UrgentNN': 95.29}
+  stops: DEPOT -> C036 -> C019 -> C064 -> C015 -> C094 -> C001 -> DEPOT  (89.67 km)
+  full road path: DEPOT > C036 > C007 > C042 > C111 > C021 > C009 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C064 > C015 > C093 > C060 > C101 > C037 > C065 > C006 > C094 > C003 > C050 > C041 > C001 > C039 > DEPOT
+    P162 -> C036                6kg  4L prio 1 deadline 41.5h  ETA 18:09h  [ok]
+    P316 -> C019                4kg 12L prio 5 deadline 42.1h  ETA 18:44h  [ok]
+    P044 -> C064                8kg  5L prio 2 deadline 41.9h  ETA 19:47h  [ok]
+    P323 -> C015                8kg 15L prio 5 deadline 42.0h  ETA 19:56h  [ok]
+    P154 -> C094                6kg  9L prio 4 deadline 42.1h  ETA 20:45h  [ok]
+    P342 -> C001                8kg  4L prio 3 deadline 42.0h  ETA 21:15h  [ok]
+
+Trip 70 | Van 4 | depart 18:15h -> back 22:08h | load 40/40 kg, 50/50 L | SwiftScore 137
+  route method: NN+2opt   candidate lengths (km): {'NN': 112.61, 'NN+2opt': 101.66, 'UrgentNN': 101.66}
+  stops: DEPOT -> C036 -> C107 -> C016 -> C090 -> C106 -> C006 -> DEPOT  (101.66 km)
+  full road path: DEPOT > C036 > C007 > C042 > C107 > C030 > C043 > C078 > C086 > C016 > C086 > C078 > C043 > C059 > C100 > C090 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C063 > C072 > C106 > C017 > C068 > C071 > C094 > C006 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P133 -> C036               11kg 13L prio 3 deadline 42.2h  ETA 18:20h  [ok]
+    P446 -> C107               11kg  3L prio 1 deadline 40.3h  ETA 18:32h  [ok]
+    P379 -> C016                8kg 13L prio 1 deadline 35.5h  ETA 19:05h  [ok]
+    P383 -> C090                2kg  3L prio 2 deadline 42.1h  ETA 19:45h  [ok]
+    P073 -> C106                1kg 15L prio 3 deadline 42.3h  ETA 20:43h  [ok]
+    P170 -> C006                7kg  3L prio 3 deadline 42.1h  ETA 21:25h  [ok]
+
+Trip 71 | Van 9 | depart 18:20h -> back 22:58h | load 39/40 kg, 50/50 L | SwiftScore 146
+  route method: NN+2opt   candidate lengths (km): {'NN': 127.15, 'NN+2opt': 126.39, 'UrgentNN': 126.39}
+  stops: DEPOT -> C037 -> C012 -> C118 -> C066 -> C110 -> DEPOT  (126.39 km)
+  full road path: DEPOT > C042 > C111 > C077 > C058 > C105 > C103 > C095 > C037 > C065 > C012 > C055 > C031 > C041 > C056 > C005 > C054 > C062 > C082 > C118 > C082 > C097 > C098 > C002 > C004 > C066 > C034 > C038 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C110 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P325 -> C037                6kg 14L prio 3 deadline 42.8h  ETA 19:07h  [ok]
+    P385 -> C012               12kg 14L prio 4 deadline 43.0h  ETA 19:24h  [ok]
+    P141 -> C118                6kg 12L prio 3 deadline 42.9h  ETA 20:13h  [ok]
+    P298 -> C066                3kg  5L prio 3 deadline 42.8h  ETA 20:58h  [ok]
+    P469 -> C110               12kg  5L prio 1 deadline 30.7h  ETA 22:04h  [ok]
+
+Trip 72 | Van 1 | depart 18:23h -> back 23:32h | load 40/40 kg, 46/50 L | SwiftScore 217
+  route method: NN+2opt   candidate lengths (km): {'NN': 142.27, 'NN+2opt': 139.42, 'UrgentNN': 149.49}
+  stops: DEPOT -> C062 -> C035 -> C113 -> C038 -> C076 -> C074 -> DEPOT  (139.42 km)
+  full road path: DEPOT > C039 > C001 > C005 > C054 > C062 > C097 > C098 > C002 > C004 > C099 > C035 > C034 > C113 > C034 > C038 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C076 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C074 > C108 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P311 -> C062                7kg 14L prio 2 deadline 42.1h  ETA 18:51h  [ok]
+    P233 -> C035               12kg 14L prio 2 deadline 26.6h  ETA 19:37h  [ok]
+    P448 -> C113                5kg  5L prio 5 deadline 43.3h  ETA 19:52h  [ok]
+    P080 -> C038                2kg  3L prio 5 deadline 43.4h  ETA 20:05h  [ok]
+    P205 -> C076                2kg  3L prio 2 deadline 43.5h  ETA 21:10h  [ok]
+    P209 -> C074               12kg  7L prio 5 deadline 43.3h  ETA 22:36h  [ok]
+
+Trip 73 | Van 15 | depart 18:54h -> back 22:35h | load 37/40 kg, 49/50 L | SwiftScore 187
+  route method: NN+2opt   candidate lengths (km): {'NN': 98.2, 'NN+2opt': 97.97, 'UrgentNN': 107.99}
+  stops: DEPOT -> C036 -> C029 -> C091 -> C111 -> C017 -> DEPOT  (97.97 km)
+  full road path: DEPOT > C036 > C029 > C075 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C091 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C119 > C083 > C001 > C041 > C050 > C068 > C017 > C068 > C050 > C041 > C001 > C039 > DEPOT
+    P002 -> C036                8kg 11L prio 5 deadline 43.8h  ETA 18:59h  [ok]
+    P241 -> C029                4kg 14L prio 5 deadline 43.9h  ETA 19:10h  [ok]
+    P059 -> C091                5kg  5L prio 4 deadline 43.7h  ETA 20:09h  [ok]
+    P357 -> C111                8kg 13L prio 3 deadline 43.9h  ETA 20:51h  [ok]
+    P043 -> C017               12kg  6L prio 1 deadline 17.6h  ETA 21:46h  [LATE]
+
+Trip 74 | Van 12 | depart 19:16h -> back 24:25h | load 40/40 kg, 49/50 L | SwiftScore 224
+  route method: NN+2opt   candidate lengths (km): {'NN': 140.25, 'NN+2opt': 137.02, 'UrgentNN': 140.25}
+  stops: DEPOT -> C041 -> C050 -> C072 -> C093 -> C108 -> C079 -> C090 -> DEPOT  (137.02 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C072 > C017 > C068 > C071 > C094 > C006 > C065 > C037 > C101 > C060 > C093 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C109 > C028 > C016 > C086 > C078 > C043 > C059 > C100 > C090 > C100 > C059 > C043 > C030 > C042 > DEPOT
+    P467 -> C041               11kg 12L prio 1 deadline  6.3h  ETA 19:36h  [LATE]
+    P013 -> C050                3kg 11L prio 1 deadline 42.4h  ETA 19:44h  [ok]
+    P191 -> C072                5kg  4L prio 2 deadline 44.8h  ETA 20:14h  [ok]
+    P493 -> C093                6kg  2L prio 4 deadline 45.2h  ETA 21:27h  [ok]
+    P161 -> C108                7kg  7L prio 5 deadline 44.2h  ETA 21:49h  [ok]
+    P218 -> C079                2kg  5L prio 5 deadline 44.5h  ETA 22:52h  [ok]
+    P173 -> C090                6kg  8L prio 3 deadline 44.8h  ETA 23:46h  [ok]
+
+Trip 75 | Van 3 | depart 19:48h -> back 22:24h | load 39/40 kg, 48/50 L | SwiftScore 215
+  route method: NN   candidate lengths (km): {'NN': 65.85, 'NN+2opt': 65.85, 'UrgentNN': 74.38}
+  stops: DEPOT -> C031 -> C094 -> C063 -> C118 -> C024 -> DEPOT  (65.85 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C006 > C094 > C071 > C068 > C017 > C072 > C063 > C008 > C013 > C118 > C082 > C024 > C054 > C005 > C001 > C039 > DEPOT
+    P065 -> C031                2kg 13L prio 2 deadline 45.5h  ETA 20:14h  [ok]
+    P282 -> C094               10kg  1L prio 5 deadline 45.6h  ETA 20:41h  [ok]
+    P322 -> C063                4kg 13L prio 4 deadline 45.4h  ETA 21:18h  [ok]
+    P028 -> C118               12kg  6L prio 5 deadline 45.8h  ETA 21:36h  [ok]
+    P003 -> C024               11kg 15L prio 5 deadline 45.4h  ETA 21:51h  [ok]
+
+Trip 76 | Van 11 | depart 20:12h -> back 24:48h | load 40/40 kg, 49/50 L | SwiftScore 169
+  route method: NN+2opt   candidate lengths (km): {'NN': 126.89, 'NN+2opt': 120.41, 'UrgentNN': 131.44}
+  stops: DEPOT -> C042 -> C019 -> C023 -> C064 -> C051 -> C115 -> C097 -> DEPOT  (120.41 km)
+  full road path: DEPOT > C042 > C111 > C021 > C009 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C064 > C061 > C060 > C101 > C037 > C065 > C006 > C094 > C071 > C068 > C017 > C051 > C053 > C115 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C097 > C098 > C029 > C036 > DEPOT
+    P314 -> C042                3kg  6L prio 3 deadline 45.9h  ETA 20:18h  [ok]
+    P491 -> C019                7kg  1L prio 2 deadline 45.6h  ETA 20:48h  [ok]
+    P148 -> C023               12kg  6L prio 1 deadline 22.9h  ETA 21:46h  [ok]
+    P281 -> C064                6kg  8L prio 1 deadline 45.8h  ETA 21:56h  [ok]
+    P411 -> C051                7kg 11L prio 4 deadline 46.0h  ETA 23:17h  [ok]
+    P274 -> C115                4kg  9L prio 2 deadline 45.3h  ETA 23:29h  [ok]
+    P185 -> C097                1kg  8L prio 3 deadline 45.9h  ETA 24:12h  [ok]
+
+Trip 77 | Van 7 | depart 20:13h -> back 24:26h | load 39/40 kg, 44/50 L | SwiftScore 166
+  route method: NN+2opt   candidate lengths (km): {'NN': 116.91, 'NN+2opt': 111.41, 'UrgentNN': 139.18}
+  stops: DEPOT -> C039 -> C041 -> C053 -> C082 -> C077 -> C026 -> DEPOT  (111.41 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C017 > C106 > C053 > C106 > C072 > C063 > C008 > C013 > C118 > C082 > C062 > C054 > C005 > C001 > C083 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P450 -> C039                3kg 10L prio 4 deadline 46.3h  ETA 20:21h  [ok]
+    P027 -> C041                6kg  3L prio 1 deadline 46.1h  ETA 20:39h  [ok]
+    P315 -> C053               11kg  1L prio 3 deadline 46.1h  ETA 21:15h  [ok]
+    P186 -> C082                2kg 14L prio 1 deadline 41.5h  ETA 21:52h  [ok]
+    P051 -> C077                7kg 10L prio 3 deadline 46.0h  ETA 22:35h  [ok]
+    P473 -> C026               10kg  6L prio 4 deadline 46.2h  ETA 23:24h  [ok]
+
+Trip 78 | Van 10 | depart 20:36h -> back 23:56h | load 37/40 kg, 46/50 L | SwiftScore 215
+  route method: NN+2opt   candidate lengths (km): {'NN': 89.82, 'NN+2opt': 87.58, 'UrgentNN': 89.82}
+  stops: DEPOT -> C049 -> C081 -> C093 -> C061 -> C042 -> DEPOT  (87.58 km)
+  full road path: DEPOT > C036 > C029 > C075 > C049 > C075 > C043 > C078 > C081 > C078 > C043 > C030 > C107 > C111 > C077 > C058 > C105 > C048 > C108 > C023 > C061 > C093 > C061 > C023 > C108 > C048 > C105 > C058 > C077 > C111 > C042 > DEPOT
+    P061 -> C049                8kg  8L prio 4 deadline 46.4h  ETA 20:00h  [ok]
+    P078 -> C081               11kg 12L prio 5 deadline 46.6h  ETA 21:26h  [ok]
+    P022 -> C093                6kg 14L prio 2 deadline 43.9h  ETA 22:43h  [ok]
+    P302 -> C061                4kg  6L prio 5 deadline 46.4h  ETA 22:53h  [ok]
+    P212 -> C042                8kg  6L prio 5 deadline 46.5h  ETA 23:45h  [ok]
+
+Trip 79 | Van 14 | depart 20:43h -> back 24:56h | load 40/40 kg, 48/50 L | SwiftScore 196
+  route method: NN+2opt   candidate lengths (km): {'NN': 124.61, 'NN+2opt': 111.75, 'UrgentNN': 116.75}
+  stops: DEPOT -> C007 -> C033 -> C075 -> C088 -> C065 -> C055 -> DEPOT  (111.75 km)
+  full road path: DEPOT > C007 > C042 > C033 > C030 > C043 > C075 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C085 > C088 > C085 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C103 > C095 > C070 > C046 > C012 > C065 > C012 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P378 -> C007               12kg 10L prio 3 deadline 46.0h  ETA 20:47h  [ok]
+    P483 -> C033                4kg  4L prio 4 deadline 46.9h  ETA 20:00h  [ok]
+    P134 -> C075                4kg 13L prio 2 deadline 46.7h  ETA 21:22h  [ok]
+    P192 -> C088                4kg 14L prio 1 deadline 41.3h  ETA 22:28h  [ok]
+    P246 -> C065               10kg  6L prio 4 deadline 47.0h  ETA 24:05h  [ok]
+    P313 -> C055                6kg  1L prio 5 deadline 46.8h  ETA 24:20h  [ok]
+
+Trip 80 | Van 6 | depart 20:49h -> back 25:51h | load 40/40 kg, 50/50 L | SwiftScore 227
+  route method: NN+2opt   candidate lengths (km): {'NN': 139.48, 'NN+2opt': 133.42, 'UrgentNN': 139.48}
+  stops: DEPOT -> C078 -> C081 -> C079 -> C064 -> C053 -> C104 -> C118 -> DEPOT  (133.42 km)
+  full road path: DEPOT > C042 > C030 > C043 > C078 > C081 > C047 > C069 > C022 > C025 > C079 > C109 > C028 > C019 > C009 > C021 > C077 > C058 > C105 > C048 > C108 > C023 > C064 > C061 > C060 > C101 > C037 > C065 > C006 > C094 > C071 > C068 > C017 > C106 > C053 > C106 > C072 > C063 > C104 > C118 > C082 > C062 > C054 > C005 > C001 > C039 > DEPOT
+    P457 -> C078                3kg 11L prio 1 deadline 43.2h  ETA 21:12h  [ok]
+    P243 -> C081                5kg  1L prio 5 deadline 47.6h  ETA 21:22h  [ok]
+    P345 -> C079                2kg  6L prio 4 deadline 47.3h  ETA 21:52h  [ok]
+    P224 -> C064                3kg 13L prio 1 deadline 45.9h  ETA 23:09h  [ok]
+    P348 -> C053               11kg  5L prio 5 deadline 47.6h  ETA 24:33h  [ok]
+    P124 -> C104               10kg 13L prio 5 deadline 47.4h  ETA 24:58h  [ok]
+    P137 -> C118                6kg  1L prio 1 deadline 46.9h  ETA 25:09h  [ok]
+
+Trip 81 | Van 13 | depart 21:03h -> back 24:26h | load 40/40 kg, 49/50 L | SwiftScore 98
+  route method: NN   candidate lengths (km): {'NN': 88.94, 'NN+2opt': 88.94, 'UrgentNN': 88.94}
+  stops: DEPOT -> C043 -> C034 -> C008 -> C031 -> C012 -> DEPOT  (88.94 km)
+  full road path: DEPOT > C042 > C030 > C043 > C059 > C100 > C038 > C034 > C038 > C090 > C002 > C098 > C097 > C082 > C118 > C013 > C008 > C013 > C118 > C082 > C062 > C054 > C005 > C056 > C041 > C031 > C055 > C012 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P410 -> C043                9kg  2L prio 1 deadline 47.7h  ETA 21:20h  [ok]
+    P296 -> C034               10kg 11L prio 1 deadline 15.4h  ETA 21:46h  [LATE]
+    P009 -> C008                6kg 15L prio 3 deadline 47.8h  ETA 22:42h  [ok]
+    P436 -> C031                3kg 13L prio 1 deadline 46.1h  ETA 23:28h  [ok]
+    P040 -> C012               12kg  8L prio 3 deadline 46.5h  ETA 23:44h  [ok]
+
+Trip 82 | Van 2 | depart 21:28h -> back 23:51h | load 40/40 kg, 49/50 L | SwiftScore 65
+  route method: NN   candidate lengths (km): {'NN': 61.56, 'NN+2opt': 61.56, 'UrgentNN': 73.2}
+  stops: DEPOT -> C119 -> C095 -> C101 -> C094 -> DEPOT  (61.56 km)
+  full road path: DEPOT > C039 > C083 > C119 > C058 > C105 > C103 > C095 > C087 > C101 > C037 > C065 > C006 > C094 > C003 > C050 > C041 > C001 > C039 > DEPOT
+    P138 -> C119               10kg 15L prio 2 deadline 40.5h  ETA 21:46h  [ok]
+    P402 -> C095               11kg 14L prio 2 deadline 39.5h  ETA 22:17h  [ok]
+    P115 -> C101                9kg 12L prio 1 deadline 39.6h  ETA 22:33h  [ok]
+    P023 -> C094               10kg  8L prio 1 deadline 33.8h  ETA 23:09h  [ok]
+
+Trip 83 | Van 8 | depart 21:42h -> back 25:11h | load 39/40 kg, 48/50 L | SwiftScore 56
+  route method: NN+2opt   candidate lengths (km): {'NN': 102.93, 'NN+2opt': 94.53, 'UrgentNN': 112.12}
+  stops: DEPOT -> C006 -> C105 -> C119 -> C067 -> DEPOT  (94.53 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C006 > C065 > C012 > C046 > C070 > C095 > C103 > C105 > C058 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C025 > C080 > C067 > C080 > C022 > C069 > C047 > C081 > C078 > C043 > C030 > C042 > DEPOT
+    P193 -> C006                8kg 11L prio 1 deadline 39.9h  ETA 22:21h  [ok]
+    P369 -> C105               11kg  8L prio 1 deadline 29.7h  ETA 22:57h  [ok]
+    P126 -> C119               12kg 14L prio 2 deadline 42.2h  ETA 23:15h  [ok]
+    P006 -> C067                8kg 15L prio 1 deadline 36.2h  ETA 24:11h  [ok]
+
+Trip 84 | Van 5 | depart 21:48h -> back 24:06h | load 40/40 kg, 49/50 L | SwiftScore 54
+  route method: NN+2opt   candidate lengths (km): {'NN': 60.54, 'NN+2opt': 59.07, 'UrgentNN': 60.54}
+  stops: DEPOT -> C107 -> C116 -> C097 -> C119 -> DEPOT  (59.07 km)
+  full road path: DEPOT > C042 > C107 > C030 > C043 > C059 > C116 > C100 > C090 > C002 > C098 > C097 > C062 > C054 > C005 > C001 > C083 > C119 > C083 > C039 > DEPOT
+    P104 -> C107                8kg 15L prio 1 deadline 43.3h  ETA 21:56h  [ok]
+    P263 -> C116                9kg  6L prio 1 deadline 47.0h  ETA 22:24h  [ok]
+    P041 -> C097               11kg 14L prio 1 deadline 39.0h  ETA 23:07h  [ok]
+    P242 -> C119               12kg 14L prio 1 deadline  4.9h  ETA 23:44h  [LATE]
+
+Trip 85 | Van 4 | depart 22:23h -> back 26:03h | load 36/40 kg, 21/50 L | SwiftScore 35
+  route method: NN   candidate lengths (km): {'NN': 102.28, 'NN+2opt': 102.28, 'UrgentNN': 102.28}
+  stops: DEPOT -> C062 -> C004 -> C112 -> DEPOT  (102.28 km)
+  full road path: DEPOT > C039 > C001 > C005 > C054 > C062 > C097 > C098 > C002 > C004 > C066 > C034 > C038 > C100 > C059 > C043 > C078 > C086 > C016 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C112 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P147 -> C062               12kg 13L prio 1 deadline 35.5h  ETA 22:51h  [ok]
+    P081 -> C004               12kg  5L prio 1 deadline 39.9h  ETA 23:25h  [ok]
+    P143 -> C112               12kg  3L prio 1 deadline 37.6h  ETA 24:53h  [ok]
+
+Trip 86 | Van 3 | depart 22:39h -> back 25:53h | load 31/40 kg, 25/50 L | SwiftScore 33
+  route method: NN   candidate lengths (km): {'NN': 89.23, 'NN+2opt': 89.23, 'UrgentNN': 89.23}
+  stops: DEPOT -> C050 -> C068 -> C076 -> DEPOT  (89.23 km)
+  full road path: DEPOT > C039 > C001 > C041 > C050 > C068 > C050 > C041 > C001 > C083 > C119 > C077 > C021 > C009 > C019 > C028 > C109 > C079 > C096 > C027 > C026 > C018 > C076 > C018 > C026 > C027 > C096 > C079 > C109 > C028 > C019 > C009 > C021 > C111 > C042 > DEPOT
+    P213 -> C050                9kg 10L prio 1 deadline 43.8h  ETA 23:03h  [ok]
+    P036 -> C068               11kg  6L prio 1 deadline 41.5h  ETA 23:19h  [ok]
+    P031 -> C076               11kg  9L prio 1 deadline 41.1h  ETA 24:50h  [ok]
+
+Trip 87 | Van 15 | depart 22:50h -> back 24:08h | load 11/40 kg, 12/50 L | SwiftScore 11
+  route method: NN   candidate lengths (km): {'NN': 36.94, 'NN+2opt': 36.94, 'UrgentNN': 36.94}
+  stops: DEPOT -> C012 -> DEPOT  (36.94 km)
+  full road path: DEPOT > C039 > C001 > C041 > C031 > C055 > C012 > C055 > C031 > C041 > C001 > C039 > DEPOT
+    P488 -> C012               11kg 12L prio 1 deadline 46.6h  ETA 23:27h  [ok]
+
+SUMMARY: {'trips': 87, 'delivered': 500, 'undeliverable': 0, 'total_km': 9280.23, 'late_parcels': 20, 'on_time_pct': 96.0, 'makespan_h': 26.04, 'total_value': 16505}

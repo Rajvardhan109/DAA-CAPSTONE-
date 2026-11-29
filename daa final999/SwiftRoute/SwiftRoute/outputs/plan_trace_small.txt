@@ -1,0 +1,31 @@
+Trip 1 | Van 1 | depart 00:00h -> back 03:36h | load 38/40 kg, 48/50 L | SwiftScore 356
+  route method: NN   candidate lengths (km): {'NN': 87.93, 'NN+2opt': 87.93, 'UrgentNN': 88.32}
+  stops: DEPOT -> Vatika Chowk -> Sector 49 -> Golf Course Road -> IFFCO Chowk -> Sikanderpur -> DLF Phase 3 -> Cyber Hub -> Sector 14 -> DEPOT  (87.93 km)
+  full road path: DEPOT > Badshahpur > Vatika Chowk > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Sikanderpur > DLF Phase 3 > Cyber Hub > IFFCO Chowk > Sector 14 > Huda City Centre > Sector 56 > Sector 49 > Badshahpur > DEPOT
+    P010 -> Vatika Chowk        9kg  4L prio 3 deadline  8.0h  ETA 00:38h  [ok]
+    P004 -> Sector 49           3kg  2L prio 5 deadline 11.7h  ETA 00:46h  [ok]
+    P015 -> Golf Course Road    2kg  1L prio 1 deadline  4.6h  ETA 01:08h  [ok]
+    P007 -> IFFCO Chowk         1kg 14L prio 5 deadline  2.8h  ETA 01:25h  [ok]
+    P011 -> Sikanderpur         2kg  8L prio 3 deadline  6.9h  ETA 01:35h  [ok]
+    P005 -> DLF Phase 3        11kg  1L prio 5 deadline 13.8h  ETA 01:44h  [ok]
+    P009 -> Cyber Hub           8kg  6L prio 4 deadline  9.1h  ETA 01:50h  [ok]
+    P012 -> Sector 14           2kg 12L prio 3 deadline  5.8h  ETA 02:14h  [ok]
+
+Trip 2 | Van 1 | depart 03:51h -> back 06:14h | load 40/40 kg, 41/50 L | SwiftScore 164
+  route method: NN   candidate lengths (km): {'NN': 66.64, 'NN+2opt': 66.64, 'UrgentNN': 66.64}
+  stops: DEPOT -> Vatika Chowk -> Huda City Centre -> DEPOT  (66.64 km)
+  full road path: DEPOT > Badshahpur > Vatika Chowk > Sector 49 > Sector 56 > Huda City Centre > Sector 56 > Sector 49 > Badshahpur > DEPOT
+    P013 -> Vatika Chowk        9kg  5L prio 1 deadline  2.8h  ETA 04:29h  [LATE]
+    P003 -> Huda City Centre   11kg 10L prio 2 deadline  3.1h  ETA 05:03h  [LATE]
+    P001 -> Huda City Centre    9kg 14L prio 4 deadline  7.4h  ETA 05:03h  [ok]
+    P006 -> Huda City Centre   11kg 12L prio 5 deadline  9.8h  ETA 05:03h  [ok]
+
+Trip 3 | Van 1 | depart 06:29h -> back 09:32h | load 16/40 kg, 26/50 L | SwiftScore 66
+  route method: UrgentNN   candidate lengths (km): {'NN': 84.14, 'NN+2opt': 84.14, 'UrgentNN': 84.14}
+  stops: DEPOT -> Sohna Chowk -> Udyog Vihar -> Cyber Hub -> DEPOT  (84.14 km)
+  full road path: DEPOT > Sohna Chowk > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Cyber Hub > Udyog Vihar > Cyber Hub > IFFCO Chowk > Golf Course Road > Sector 56 > Sector 49 > Badshahpur > DEPOT
+    P008 -> Sohna Chowk         4kg 15L prio 2 deadline  9.2h  ETA 06:33h  [ok]
+    P002 -> Udyog Vihar        10kg  4L prio 2 deadline 11.6h  ETA 08:02h  [ok]
+    P014 -> Cyber Hub           2kg  7L prio 1 deadline 12.2h  ETA 08:10h  [ok]
+
+SUMMARY: {'trips': 3, 'delivered': 15, 'undeliverable': 0, 'total_km': 238.71, 'late_parcels': 2, 'on_time_pct': 86.7, 'makespan_h': 9.54, 'total_value': 586}

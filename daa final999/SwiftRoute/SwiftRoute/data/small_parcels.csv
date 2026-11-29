@@ -1,0 +1,16 @@
+pid,dest,weight_kg,volume_l,priority,deadline_h
+P001,Huda City Centre,9,14,4,7.4
+P002,Udyog Vihar,10,4,2,11.6
+P003,Huda City Centre,11,10,2,3.1
+P004,Sector 49,3,2,5,11.7
+P005,DLF Phase 3,11,1,5,13.8
+P006,Huda City Centre,11,12,5,9.8
+P007,IFFCO Chowk,1,14,5,2.8
+P008,Sohna Chowk,4,15,2,9.2
+P009,Cyber Hub,8,6,4,9.1
+P010,Vatika Chowk,9,4,3,8.0
+P011,Sikanderpur,2,8,3,6.9
+P012,Sector 14,2,12,3,5.8
+P013,Vatika Chowk,9,5,1,2.8
+P014,Cyber Hub,2,7,1,12.2
+P015,Golf Course Road,2,1,1,4.6

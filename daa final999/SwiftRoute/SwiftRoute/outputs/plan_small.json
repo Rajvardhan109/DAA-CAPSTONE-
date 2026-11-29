@@ -1,0 +1,133 @@
+[
+ {
+  "trip": 1,
+  "van": 1,
+  "depart_h": 0.0,
+  "return_h": 3.6,
+  "parcels": [
+   "P007",
+   "P015",
+   "P012",
+   "P011",
+   "P010",
+   "P009",
+   "P004",
+   "P005"
+  ],
+  "weight_kg": 38,
+  "volume_l": 48,
+  "swiftscore": 356,
+  "stops": [
+   "DEPOT",
+   "Vatika Chowk",
+   "Sector 49",
+   "Golf Course Road",
+   "IFFCO Chowk",
+   "Sikanderpur",
+   "DLF Phase 3",
+   "Cyber Hub",
+   "Sector 14"
+  ],
+  "road_path": [
+   "DEPOT",
+   "Badshahpur",
+   "Vatika Chowk",
+   "Sector 49",
+   "Sector 56",
+   "Golf Course Road",
+   "IFFCO Chowk",
+   "Sikanderpur",
+   "DLF Phase 3",
+   "Cyber Hub",
+   "IFFCO Chowk",
+   "Sector 14",
+   "Huda City Centre",
+   "Sector 56",
+   "Sector 49",
+   "Badshahpur",
+   "DEPOT"
+  ],
+  "length_km": 87.93,
+  "method": "NN",
+  "late": []
+ },
+ {
+  "trip": 2,
+  "van": 1,
+  "depart_h": 3.85,
+  "return_h": 6.24,
+  "parcels": [
+   "P013",
+   "P003",
+   "P001",
+   "P006"
+  ],
+  "weight_kg": 40,
+  "volume_l": 41,
+  "swiftscore": 164,
+  "stops": [
+   "DEPOT",
+   "Vatika Chowk",
+   "Huda City Centre"
+  ],
+  "road_path": [
+   "DEPOT",
+   "Badshahpur",
+   "Vatika Chowk",
+   "Sector 49",
+   "Sector 56",
+   "Huda City Centre",
+   "Sector 56",
+   "Sector 49",
+   "Badshahpur",
+   "DEPOT"
+  ],
+  "length_km": 66.64,
+  "method": "NN",
+  "late": [
+   "P013",
+   "P003"
+  ]
+ },
+ {
+  "trip": 3,
+  "van": 1,
+  "depart_h": 6.49,
+  "return_h": 9.54,
+  "parcels": [
+   "P008",
+   "P002",
+   "P014"
+  ],
+  "weight_kg": 16,
+  "volume_l": 26,
+  "swiftscore": 66,
+  "stops": [
+   "DEPOT",
+   "Sohna Chowk",
+   "Udyog Vihar",
+   "Cyber Hub"
+  ],
+  "road_path": [
+   "DEPOT",
+   "Sohna Chowk",
+   "Badshahpur",
+   "Sector 49",
+   "Sector 56",
+   "Golf Course Road",
+   "IFFCO Chowk",
+   "Cyber Hub",
+   "Udyog Vihar",
+   "Cyber Hub",
+   "IFFCO Chowk",
+   "Golf Course Road",
+   "Sector 56",
+   "Sector 49",
+   "Badshahpur",
+   "DEPOT"
+  ],
+  "length_km": 84.14,
+  "method": "UrgentNN",
+  "late": []
+ }
+]

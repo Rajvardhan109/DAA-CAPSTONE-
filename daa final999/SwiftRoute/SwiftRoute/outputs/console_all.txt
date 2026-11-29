@@ -1,0 +1,147 @@
+[data] small :   16 nodes,   31 edges,   15 parcels
+[data] medium:   30 nodes,   53 edges,   60 parcels
+[data] large :  120 nodes,  224 edges,  500 parcels
+==============================================================================
+SWIFTROUTE DEMO - dataset: small (Sohna-Gurugram, 16 nodes, 15 parcels)
+==============================================================================
+
+[PHASE 1] Problem set-up
+Van: 40 kg / 50 L, 30.0 km/h, 5.0 min per stop
+Graph adjacency list (neighbour:km):
+  DEPOT             -> Badshahpur:18.04, Sohna Chowk:2.13, Vatika Chowk:20.35
+  Sohna Chowk       -> Badshahpur:19.71, DEPOT:2.13, Vatika Chowk:22.09
+  Sector 82         -> Badshahpur:2.67, Sector 49:4.13, Vatika Chowk:3.57
+  Badshahpur        -> DEPOT:18.04, Sector 49:2.14, Sector 82:2.67, Sohna Chowk:19.71, Vatika Chowk:1.14
+  Vatika Chowk      -> Badshahpur:1.14, DEPOT:20.35, Sector 49:1.32, Sector 82:3.57, Sohna Chowk:22.09
+  Sector 49         -> Badshahpur:2.14, Sector 56:7.0, Sector 82:4.13, Vatika Chowk:1.32
+  Sector 56         -> Golf Course Road:1.44, Huda City Centre:5.98, Sector 49:7.0
+  Golf Course Road  -> Huda City Centre:4.6, IFFCO Chowk:6.02, Sector 56:1.44
+  Huda City Centre  -> Golf Course Road:4.6, IFFCO Chowk:1.89, Sector 14:5.25, Sector 56:5.98, Sikanderpur:4.43
+  Sector 14         -> Huda City Centre:5.25, IFFCO Chowk:5.36, Palam Vihar:7.5
+  IFFCO Chowk       -> Cyber Hub:4.16, Golf Course Road:6.02, Huda City Centre:1.89, Palam Vihar:8.86, Sector 14:5.36, Sikanderpur:2.65
+  Sikanderpur       -> Cyber Hub:1.9, DLF Phase 3:1.65, Huda City Centre:4.43, IFFCO Chowk:2.65, Udyog Vihar:3.11
+  DLF Phase 3       -> Cyber Hub:0.74, Sikanderpur:1.65, Udyog Vihar:1.9
+  Cyber Hub         -> DLF Phase 3:0.74, IFFCO Chowk:4.16, Sikanderpur:1.9, Udyog Vihar:1.37
+  Udyog Vihar       -> Cyber Hub:1.37, DLF Phase 3:1.9, Palam Vihar:7.91, Sikanderpur:3.11
+  Palam Vihar       -> IFFCO Chowk:8.86, Sector 14:7.5, Udyog Vihar:7.91
+Parcels (as loaded):
+  P001 dest=Huda City Centre   9kg 14L prio=4 deadline= 7.4h SwiftScore=47
+  P002 dest=Udyog Vihar       10kg  4L prio=2 deadline=11.6h SwiftScore=25
+  P003 dest=Huda City Centre  11kg 10L prio=2 deadline= 3.1h SwiftScore=35
+  P004 dest=Sector 49          3kg  2L prio=5 deadline=11.7h SwiftScore=55
+  P005 dest=DLF Phase 3       11kg  1L prio=5 deadline=13.8h SwiftScore=54
+  P006 dest=Huda City Centre  11kg 12L prio=5 deadline= 9.8h SwiftScore=56
+  P007 dest=IFFCO Chowk        1kg 14L prio=5 deadline= 2.8h SwiftScore=66
+  P008 dest=Sohna Chowk        4kg 15L prio=2 deadline= 9.2h SwiftScore=26
+  P009 dest=Cyber Hub          8kg  6L prio=4 deadline= 9.1h SwiftScore=46
+  P010 dest=Vatika Chowk       9kg  4L prio=3 deadline= 8.0h SwiftScore=37
+  P011 dest=Sikanderpur        2kg  8L prio=3 deadline= 6.9h SwiftScore=38
+  P012 dest=Sector 14          2kg 12L prio=3 deadline= 5.8h SwiftScore=39
+  P013 dest=Vatika Chowk       9kg  5L prio=1 deadline= 2.8h SwiftScore=26
+  P014 dest=Cyber Hub          2kg  7L prio=1 deadline=12.2h SwiftScore=15
+  P015 dest=Golf Course Road   2kg  1L prio=1 deadline= 4.6h SwiftScore=21
+
+[PHASE 2a] Sorting - earliest deadline, then priority (merge sort)
+   1. P007 deadline= 2.8h prio=5 -> IFFCO Chowk
+   2. P013 deadline= 2.8h prio=1 -> Vatika Chowk
+   3. P003 deadline= 3.1h prio=2 -> Huda City Centre
+   4. P015 deadline= 4.6h prio=1 -> Golf Course Road
+   5. P012 deadline= 5.8h prio=3 -> Sector 14
+   6. P011 deadline= 6.9h prio=3 -> Sikanderpur
+   7. P001 deadline= 7.4h prio=4 -> Huda City Centre
+   8. P010 deadline= 8.0h prio=3 -> Vatika Chowk
+   9. P009 deadline= 9.1h prio=4 -> Cyber Hub
+  10. P008 deadline= 9.2h prio=2 -> Sohna Chowk
+  11. P006 deadline= 9.8h prio=5 -> Huda City Centre
+  12. P002 deadline=11.6h prio=2 -> Udyog Vihar
+  13. P004 deadline=11.7h prio=5 -> Sector 49
+  14. P014 deadline=12.2h prio=1 -> Cyber Hub
+  15. P005 deadline=13.8h prio=5 -> DLF Phase 3
+  check: insertion / merge / quick / heap sort give identical order  [OK]
+
+[PHASE 2b] DP box filling for trip 1
+  1-D DP (weight only, cap 40 kg): best SwiftScore = 383
+  DP table rows = first 8 sorted parcels, columns = capacity 0,5,10,...,40
+  cap      0    5   10   15   20   25   30   35   40
+  none     0    0    0    0    0    0    0    0    0
+  P007     0   66   66   66   66   66   66   66   66
+  P013     0   66   92   92   92   92   92   92   92
+  P003     0   66   92  101  101  127  127  127  127
+  P015     0   87   92  122  122  148  148  148  148
+  P012     0  126  126  152  161  187  187  187  187
+  P011     0  143  164  169  199  204  225  225  225
+  P001     0  143  164  190  211  237  246  251  272
+  P010     0  143  164  190  211  248  248  274  283
+  selected (weight only): P007, P015, P012, P011, P001, P009, P006, P004, P014
+  2-D DP (weight + volume): best SwiftScore = 356
+  selected (final packing plan): P007, P015, P012, P011, P010, P009, P004, P005
+  load = 38 kg, 48 L
+  greedy value/weight baseline (weight only) = 353  vs DP = 383  (92.2% of optimal)
+
+[PHASE 3] Graph processing + route
+  Dijkstra from DEPOT (shortest distance and path):
+    Sohna Chowk          2.13 km   DEPOT > Sohna Chowk
+    Badshahpur          18.04 km   DEPOT > Badshahpur
+    Vatika Chowk        19.18 km   DEPOT > Badshahpur > Vatika Chowk
+    Sector 49           20.18 km   DEPOT > Badshahpur > Sector 49
+    Sector 82           20.71 km   DEPOT > Badshahpur > Sector 82
+    Sector 56           27.18 km   DEPOT > Badshahpur > Sector 49 > Sector 56
+    Golf Course Road    28.62 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road
+    Huda City Centre    33.16 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Huda City Centre
+    IFFCO Chowk         34.64 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk
+    Sikanderpur         37.29 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Sikanderpur
+    Sector 14           38.41 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Huda City Centre > Sector 14
+    Cyber Hub           38.80 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Cyber Hub
+    DLF Phase 3         38.94 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Sikanderpur > DLF Phase 3
+    Udyog Vihar         40.17 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Cyber Hub > Udyog Vihar
+    Palam Vihar         43.50 km   DEPOT > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Palam Vihar
+  check: Dijkstra == Floyd-Warshall for every node  [OK]
+
+  Trip-1 stops (8): ['Vatika Chowk', 'Sector 49', 'Golf Course Road', 'IFFCO Chowk', 'Sikanderpur', 'DLF Phase 3', 'Cyber Hub', 'Sector 14']
+  Nearest Neighbour : DEPOT > Vatika Chowk > Sector 49 > Golf Course Road > IFFCO Chowk > Sikanderpur > DLF Phase 3 > Cyber Hub > Sector 14  = 87.93 km
+  NN + 2-opt        : DEPOT > Vatika Chowk > Sector 49 > Golf Course Road > IFFCO Chowk > Sikanderpur > DLF Phase 3 > Cyber Hub > Sector 14  = 87.93 km
+  Brute-force optimum: DEPOT > Vatika Chowk > Sector 49 > Golf Course Road > IFFCO Chowk > Sikanderpur > DLF Phase 3 > Cyber Hub > Sector 14  = 87.93 km   (NN gap 0.0%)
+
+[FULL PLAN] all trips
+Trip 1 | Van 1 | depart 00:00h -> back 03:36h | load 38/40 kg, 48/50 L | SwiftScore 356
+  route method: NN   candidate lengths (km): {'NN': 87.93, 'NN+2opt': 87.93, 'UrgentNN': 88.32}
+  stops: DEPOT -> Vatika Chowk -> Sector 49 -> Golf Course Road -> IFFCO Chowk -> Sikanderpur -> DLF Phase 3 -> Cyber Hub -> Sector 14 -> DEPOT  (87.93 km)
+  full road path: DEPOT > Badshahpur > Vatika Chowk > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Sikanderpur > DLF Phase 3 > Cyber Hub > IFFCO Chowk > Sector 14 > Huda City Centre > Sector 56 > Sector 49 > Badshahpur > DEPOT
+    P010 -> Vatika Chowk        9kg  4L prio 3 deadline  8.0h  ETA 00:38h  [ok]
+    P004 -> Sector 49           3kg  2L prio 5 deadline 11.7h  ETA 00:46h  [ok]
+    P015 -> Golf Course Road    2kg  1L prio 1 deadline  4.6h  ETA 01:08h  [ok]
+    P007 -> IFFCO Chowk         1kg 14L prio 5 deadline  2.8h  ETA 01:25h  [ok]
+    P011 -> Sikanderpur         2kg  8L prio 3 deadline  6.9h  ETA 01:35h  [ok]
+    P005 -> DLF Phase 3        11kg  1L prio 5 deadline 13.8h  ETA 01:44h  [ok]
+    P009 -> Cyber Hub           8kg  6L prio 4 deadline  9.1h  ETA 01:50h  [ok]
+    P012 -> Sector 14           2kg 12L prio 3 deadline  5.8h  ETA 02:14h  [ok]
+
+Trip 2 | Van 1 | depart 03:51h -> back 06:14h | load 40/40 kg, 41/50 L | SwiftScore 164
+  route method: NN   candidate lengths (km): {'NN': 66.64, 'NN+2opt': 66.64, 'UrgentNN': 66.64}
+  stops: DEPOT -> Vatika Chowk -> Huda City Centre -> DEPOT  (66.64 km)
+  full road path: DEPOT > Badshahpur > Vatika Chowk > Sector 49 > Sector 56 > Huda City Centre > Sector 56 > Sector 49 > Badshahpur > DEPOT
+    P013 -> Vatika Chowk        9kg  5L prio 1 deadline  2.8h  ETA 04:29h  [LATE]
+    P003 -> Huda City Centre   11kg 10L prio 2 deadline  3.1h  ETA 05:03h  [LATE]
+    P001 -> Huda City Centre    9kg 14L prio 4 deadline  7.4h  ETA 05:03h  [ok]
+    P006 -> Huda City Centre   11kg 12L prio 5 deadline  9.8h  ETA 05:03h  [ok]
+
+Trip 3 | Van 1 | depart 06:29h -> back 09:32h | load 16/40 kg, 26/50 L | SwiftScore 66
+  route method: UrgentNN   candidate lengths (km): {'NN': 84.14, 'NN+2opt': 84.14, 'UrgentNN': 84.14}
+  stops: DEPOT -> Sohna Chowk -> Udyog Vihar -> Cyber Hub -> DEPOT  (84.14 km)
+  full road path: DEPOT > Sohna Chowk > Badshahpur > Sector 49 > Sector 56 > Golf Course Road > IFFCO Chowk > Cyber Hub > Udyog Vihar > Cyber Hub > IFFCO Chowk > Golf Course Road > Sector 56 > Sector 49 > Badshahpur > DEPOT
+    P008 -> Sohna Chowk         4kg 15L prio 2 deadline  9.2h  ETA 06:33h  [ok]
+    P002 -> Udyog Vihar        10kg  4L prio 2 deadline 11.6h  ETA 08:02h  [ok]
+    P014 -> Cyber Hub           2kg  7L prio 1 deadline 12.2h  ETA 08:10h  [ok]
+
+SUMMARY: trips=3, delivered=15, undeliverable=0, total_km=238.71, late_parcels=2, on_time_pct=86.7, makespan_h=9.54, total_value=586
+[small] trips=3, delivered=15, undeliverable=0, total_km=238.71, late_parcels=2, on_time_pct=86.7, makespan_h=9.54, total_value=586
+[small] stage time (s): sort=0.000, knapsack=0.002, dijkstra=0.000, tsp=0.000
+[small] exported outputs/plan_small.csv / .json and screenshots/gantt_small.png
+[medium] trips=11, delivered=60, undeliverable=0, total_km=1255.43, late_parcels=13, on_time_pct=78.3, makespan_h=17.52, total_value=2129
+[medium] stage time (s): sort=0.000, knapsack=0.020, dijkstra=0.001, tsp=0.000
+[medium] exported outputs/plan_medium.csv / .json and screenshots/gantt_medium.png
+[large] trips=87, delivered=500, undeliverable=0, total_km=9280.23, late_parcels=20, on_time_pct=96.0, makespan_h=26.04, total_value=16505
+[large] stage time (s): sort=0.033, knapsack=0.217, dijkstra=0.009, tsp=0.004
+[large] exported outputs/plan_large.csv / .json and screenshots/gantt_large.png
+[benchmark] charts saved to outputs/charts/
+[dashboard] outputs/dashboard.html
