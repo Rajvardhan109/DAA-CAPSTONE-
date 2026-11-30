@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SwiftRoute courier planner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#edf0ea;--panel:#f8faf6;--ink:#17212b;--mut:#5b6872;--line:#c9d1c4;--route:#0e7c7b;--hot:#c8372d;--amb:#c98a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171c;--panel:#18222a;--ink:#e6ecef;--mut:#9aa8b2;--line:#2c3a44;--route:#3cc4c0;--hot:#ff7468;--amb:#f0b429}}
+:root[data-theme="dark"]{--bg:#10171c;--panel:#18222a;--ink:#e6ecef;--mut:#9aa8b2;--line:#2c3a44;--route:#3cc4c0;--hot:#ff7468;--amb:#f0b429}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,system-ui,"Segoe UI",Arial,sans-serif}
+main{max-width:1180px;margin:auto;padding:18px 16px 40px}
+h1{font-size:34px;font-weight:800;margin:0;letter-spacing:-.02em}h2{font-size:17px;margin:0 0 8px;font-weight:800}p{margin:0}
+.lead{color:var(--mut);max-width:60ch;margin:4px 0 14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.bar label{display:grid;gap:2px;font-size:13px;color:var(--mut)}.bar output{color:var(--ink);font-weight:600}
+button,select{font:inherit;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 12px;cursor:pointer}
+button.go{background:var(--route);border-color:var(--route);color:#fff;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.stats{display:flex;gap:26px;flex-wrap:wrap;margin:16px 0}.stats b{font-size:26px;font-weight:800;margin-right:5px}.stats div{color:var(--mut)}
+.grid{display:grid;grid-template-columns:minmax(230px,300px) 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+svg{width:100%;height:auto;display:block}.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
+.trip{border-left:5px solid var(--c);padding:2px 0 2px 12px;margin:0 0 16px}.trip h3{margin:0;font-size:16px}.trip small{color:var(--mut);font-weight:400;margin-left:8px}
+.kv{display:flex;flex-wrap:wrap;gap:2px 18px;color:var(--mut);font-size:13.5px;margin:3px 0 6px}.kv span b{color:var(--ink)}
+.late{color:var(--hot);font-weight:700}.ok{color:var(--route);font-weight:700}
+.empty{color:var(--mut)}.bars div{display:grid;grid-template-columns:70px 1fr 70px;gap:8px;align-items:center;margin:4px 0;font-size:13.5px}.bars i{display:block;height:12px;background:var(--route);border-radius:3px}
+.side{display:grid;gap:16px;align-content:start}
+</style></head><body><main>
+<h1>SwiftRoute</h1>
+<p class="lead">A courier planner that runs in your browser. It sorts parcels by urgency, packs each van with a knapsack, finds real road distances with Dijkstra and orders the stops with nearest neighbour and 2-opt. Map: Sohna to Gurugram, locations approximate.</p>
+<div class="bar">
+<label>Van weight limit <output id="wo">40 kg</output><input id="W" type="range" min="20" max="80" value="40"></label>
+<label>Van volume limit <output id="vo">50 L</output><input id="V" type="range" min="20" max="100" value="50"></label>
+<label>Sorting algorithm<select id="alg"><option value="merge">Merge sort</option><option value="quick">Quick sort</option><option value="heap">Heap sort</option><option value="insertion">Insertion sort</option></select></label>
+<button class="go" id="b1">Plan next trip</button><button id="b2">Plan all trips</button><button id="b3">New random parcels</button><button id="b4">Reset</button>
+</div>
+<div class="stats" id="stats"></div>
+<div class="grid"><div class="side"><div class="card"><h2>Road map</h2><div id="map"></div></div></div>
+<div class="side"><div class="card"><h2>Planned trips</h2><div id="trips"></div></div>
+<div class="card"><h2>Parcels waiting</h2><div class="wrap" id="queue"></div></div>
+<div class="card"><h2>Sorting speed test</h2><p class="empty" style="margin-bottom:8px">Sorts 2,000 random parcels with each algorithm in your browser.</p><button id="b5">Run speed test</button><div class="bars" id="bench"></div></div></div></div>
+</main><script>
+const NODES={"DEPOT":[77.069,28.2635],"Sohna Chowk":[77.068,28.248],"Sector 82":[77.02,28.398],"Badshahpur":[77.042,28.398],"Vatika Chowk":[77.051,28.402],"Sector 49":[77.049,28.412],"Sector 56":[77.1,28.424],"Golf Course Road":[77.101,28.435],"Huda City Centre":[77.072,28.459],"Sector 14":[77.03,28.467],"IFFCO Chowk":[77.072,28.472],"Sikanderpur":[77.093,28.481],"DLF Phase 3":[77.095,28.493],"Cyber Hub":[77.089,28.495],"Udyog Vihar":[77.084,28.503],"Palam Vihar":[77.023,28.515]},EDGES=[["DEPOT","Sohna Chowk",2.13],["DEPOT","Badshahpur",18.04],["DEPOT","Vatika Chowk",20.35],["Sohna Chowk","Badshahpur",19.71],["Sohna Chowk","Vatika Chowk",22.09],["Sector 82","Badshahpur",2.67],["Sector 82","Vatika Chowk",3.57],["Sector 82","Sector 49",4.13],["Badshahpur","Vatika Chowk",1.14],["Badshahpur","Sector 49",2.14],["Vatika Chowk","Sector 49",1.32],["Sector 49","Sector 56",7.0],["Sector 56","Golf Course Road",1.44],["Sector 56","Huda City Centre",5.98],["Golf Course Road","Huda City Centre",4.6],["Golf Course Road","IFFCO Chowk",6.02],["Huda City Centre","IFFCO Chowk",1.89],["Huda City Centre","Sikanderpur",4.43],["Huda City Centre","Sector 14",5.25],["Sector 14","IFFCO Chowk",5.36],["Sector 14","Palam Vihar",7.5],["IFFCO Chowk","Sikanderpur",2.65],["IFFCO Chowk","Cyber Hub",4.16],["IFFCO Chowk","Palam Vihar",8.86],["Sikanderpur","DLF Phase 3",1.65],["Sikanderpur","Cyber Hub",1.9],["Sikanderpur","Udyog Vihar",3.11],["DLF Phase 3","Cyber Hub",0.74],["DLF Phase 3","Udyog Vihar",1.9],["Cyber Hub","Udyog Vihar",1.37],["Udyog Vihar","Palam Vihar",7.91]],CSV=[["P001","Huda City Centre",9,14,4,7.4],["P002","Udyog Vihar",10,4,2,11.6],["P003","Huda City Centre",11,10,2,3.1],["P004","Sector 49",3,2,5,11.7],["P005","DLF Phase 3",11,1,5,13.8],["P006","Huda City Centre",11,12,5,9.8],["P007","IFFCO Chowk",1,14,5,2.8],["P008","Sohna Chowk",4,15,2,9.2],["P009","Cyber Hub",8,6,4,9.1],["P010","Vatika Chowk",9,4,3,8.0],["P011","Sikanderpur",2,8,3,6.9],["P012","Sector 14",2,12,3,5.8],["P013","Vatika Chowk",9,5,1,2.8],["P014","Cyber Hub",2,7,1,12.2],["P015","Golf Course Road",2,1,1,4.6]],DEPOT="DEPOT",COL=["#0e7c7b","#c8372d","#3b5bdb","#c98a00","#7b3fa0","#2f8f3a","#a0522d","#d6336c"];
+const $=id=>document.getElementById(id),score=p=>Math.round(p.prio*10+60/(1+p.dl)),SPEED=30,SERVICE=5/60,RELOAD=.25;
+const base=CSV.map(r=>({id:r[0],dest:r[1],w:r[2],v:r[3],prio:r[4],dl:r[5]}));
+const kf=p=>[p.dl,-p.prio,p.id],cmp=(a,b)=>{const x=kf(a),y=kf(b);for(let i=0;i<3;i++){if(x[i]<y[i])return-1;if(x[i]>y[i])return 1}return 0};
+function msort(a){if(a.length<2)return a;const m=a.length>>1,l=msort(a.slice(0,m)),r=msort(a.slice(m)),o=[];let i=0,j=0;while(i<l.length&&j<r.length)o.push(cmp(r[j],l[i])<0?r[j++]:l[i++]);return o.concat(l.slice(i),r.slice(j))}
+function isort(a){a=a.slice();for(let i=1;i<a.length;i++){const c=a[i];let j=i-1;while(j>=0&&cmp(a[j],c)>0){a[j+1]=a[j];j--}a[j+1]=c}return a}
+function qsort(a){if(a.length<2)return a;const p=a[Math.floor(Math.random()*a.length)],l=[],e=[],g=[];for(const x of a){const c=cmp(x,p);(c<0?l:c>0?g:e).push(x)}return qsort(l).concat(e,qsort(g))}
+function hsort(a){a=a.slice();const sift=(i,n)=>{for(;;){let l=2*i+1,r=l+1,m=i;if(l<n&&cmp(a[l],a[m])>0)m=l;if(r<n&&cmp(a[r],a[m])>0)m=r;if(m==i)return;[a[i],a[m]]=[a[m],a[i]];i=m}};for(let i=(a.length>>1)-1;i>=0;i--)sift(i,a.length);for(let e=a.length-1;e>0;e--){[a[0],a[e]]=[a[e],a[0]];sift(0,e)}return a}
+const SORT={merge:msort,quick:qsort,heap:hsort,insertion:isort};
+function knap(ps,W,V){const n=ps.length,S=V+1,dp=[];for(let i=0;i<=n;i++)dp.push(new Int32Array((W+1)*S));
+for(let i=1;i<=n;i++){const p=ps[i-1],s=score(p),pv=dp[i-1],cu=dp[i];cu.set(pv);for(let a=p.w;a<=W;a++)for(let b=p.v;b<=V;b++){const c=pv[(a-p.w)*S+b-p.v]+s;if(c>cu[a*S+b])cu[a*S+b]=c}}
+let a=W,b=V;const ch=[];for(let i=n;i>0;i--)if(dp[i][a*S+b]!==dp[i-1][a*S+b]){ch.push(i-1);a-=ps[i-1].w;b-=ps[i-1].v}return{best:dp[n][W*S+V],ch:ch.reverse()}}
+const ADJ={};for(const n in NODES)ADJ[n]={};for(const[u,v,w]of EDGES){ADJ[u][v]=w;ADJ[v][u]=w}
+function dij(s){const d={},pr={},done=new Set();for(const n in ADJ)d[n]=Infinity;d[s]=0;for(;;){let u=null;for(const n in d)if(!done.has(n)&&(u===null||d[n]<d[u]))u=n;if(u===null||d[u]===Infinity)break;done.add(u);for(const v in ADJ[u])if(d[u]+ADJ[u][v]<d[v]){d[v]=d[u]+ADJ[u][v];pr[v]=u}}return{d,pr}}
+const SP={},sp=s=>SP[s]||(SP[s]=dij(s)),road=(s,t)=>{const p=[t];while(p[0]!==s)p.unshift(sp(s).pr[p[0]]);return p};
+const tlen=(t,D)=>t.reduce((s,_,i)=>s+D[t[i]][t[(i+1)%t.length]],0);
+function nn(D,stops,urg,al){const todo=new Set(stops),t=[DEPOT];let c=DEPOT;while(todo.size){let b=null,bc=1e9;for(const s of[...todo].sort()){const x=D[c][s]*(urg?1-al*urg[s]:1);if(x<bc){bc=x;b=s}}t.push(b);todo.delete(b);c=b}return t}
+function two(t,D){t=t.slice();let imp=true;while(imp){imp=false;for(let i=1;i<t.length-1;i++)for(let j=i+1;j<t.length;j++){const a=t[i-1],b=t[i],c=t[j],d=t[(j+1)%t.length];if(D[a][c]+D[b][d]-D[a][b]-D[c][d]<-1e-9){t.splice(i,j-i+1,...t.slice(i,j+1).reverse());imp=true}}}return t}
+let all=base.slice(),rem=[],trips=[],clock=0,seed=1;
+const hm=h=>String(Math.floor(h)).padStart(2,"0")+":"+String(Math.round((h%1)*60)%60).padStart(2,"0");
+function reset(p){all=p||all;rem=all.slice();trips=[];clock=0;render()}
+function planTrip(){if(!rem.length)return;const W=+$("W").value,V=+$("V").value;rem=SORT[$("alg").value](rem);
+const pool=rem.slice(0,30),k=knap(pool,W,V);if(!k.ch.length){rem=rem.filter(p=>p!==pool[0]);return}
+const ps=k.ch.map(i=>pool[i]);rem=rem.filter(p=>!ps.includes(p));
+const stops=[...new Set(ps.map(p=>p.dest))].sort(),nodes=[DEPOT,...stops],D={};for(const u of nodes){D[u]={};for(const v of nodes)D[u][v]=sp(u).d[v]}
+const dl={};for(const s of stops)dl[s]=Math.min(...ps.filter(p=>p.dest===s).map(p=>p.dl));const lo=Math.min(...Object.values(dl)),hi=Math.max(...Object.values(dl)),urg={};for(const s of stops)urg[s]=hi>lo?1-(dl[s]-lo)/(hi-lo):.5;
+const n1=nn(D,stops),cand={"Nearest neighbour":n1,"NN + 2-opt":two(n1,D),"Urgency-aware NN":nn(D,stops,urg,.5)};let best=null;
+for(const[name,t]of Object.entries(cand)){let c=clock,cur=DEPOT;const arr={};for(const s of t.slice(1)){c+=D[cur][s]/SPEED;arr[s]=c;c+=SERVICE;cur=s}const end=c+D[cur][DEPOT]/SPEED,late=ps.filter(p=>arr[p.dest]>p.dl+1e-9),L=tlen(t,D);
+if(!best||late.length<best.late.length||(late.length===best.late.length&&L<best.len-1e-9))best={name,t,arr,end,late,len:L,lens:Object.entries(cand).map(([n,x])=>[n,tlen(x,D)])}}
+let pth=[DEPOT];for(let i=0;i<best.t.length;i++){const a=best.t[i],b=best.t[(i+1)%best.t.length];pth=pth.concat(road(a,b).slice(1))}
+trips.push({...best,ps,score:k.best,pth,start:clock,W,V,wt:ps.reduce((s,p)=>s+p.w,0),vt:ps.reduce((s,p)=>s+p.v,0)});clock=best.end+RELOAD}
+const xs=Object.values(NODES).map(p=>p[0]),ys=Object.values(NODES).map(p=>p[1]),mnx=Math.min(...xs),mxy=Math.max(...ys),K=111.32,CL=Math.cos(28.4*Math.PI/180),SC=17,PAD=30;
+const P=n=>[(NODES[n][0]-mnx)*K*CL*SC+PAD,(mxy-NODES[n][1])*K*SC+PAD],MW=(Math.max(...xs)-mnx)*K*CL*SC+2*PAD,MH=(mxy-Math.min(...ys))*K*SC+2*PAD;
+function mapSvg(){let s=`<svg viewBox="0 0 ${MW} ${MH}" role="img" aria-label="Road map with planned routes">`;
+for(const[u,v]of EDGES){const a=P(u),b=P(v);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="var(--line)" stroke-width="1.5"/>`}
+trips.forEach((t,i)=>{const last=i===trips.length-1;s+=`<polyline fill="none" stroke="${COL[i%8]}" stroke-width="${last?3.2:2}" opacity="${last?1:.5}" stroke-linejoin="round" points="${t.pth.map(n=>P(n).join(",")).join(" ")}"/>`});
+const cnt={};rem.forEach(p=>cnt[p.dest]=(cnt[p.dest]||0)+1);
+for(const n in NODES){const[x,y]=P(n);if(n===DEPOT)s+=`<rect x="${x-7}" y="${y-7}" width="14" height="14" fill="var(--ink)" transform="rotate(45 ${x} ${y})"><title>Depot</title></rect>`;else s+=`<circle cx="${x}" cy="${y}" r="${cnt[n]?4+cnt[n]*1.4:3}" fill="${cnt[n]?"var(--amb)":"var(--mut)"}"><title>${n}${cnt[n]?": "+cnt[n]+" waiting":""}</title></circle>`}
+const t=trips[trips.length-1];if(t)t.t.slice(1).forEach((n,i)=>{const[x,y]=P(n);s+=`<circle cx="${x}" cy="${y}" r="9" fill="${COL[(trips.length-1)%8]}"/><text x="${x}" y="${y+4}" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">${i+1}</text>`});
+return s+`</svg><p class="empty" style="font-size:13px;margin-top:6px">Diamond: depot. Amber dots: parcels waiting (bigger means more). Numbers: stop order of the latest trip.</p>`}
+function render(){const del=trips.reduce((s,t)=>s+t.ps.length,0),late=trips.reduce((s,t)=>s+t.late.length,0),km=trips.reduce((s,t)=>s+t.len,0);
+$("stats").innerHTML=`<div><b>${del}/${all.length}</b>delivered</div><div><b>${trips.length}</b>trips</div><div><b>${km.toFixed(1)}</b>km driven</div><div><b>${del?Math.round(100*(del-late)/del)+"%":"–"}</b>on time</div>`;
+$("map").innerHTML=mapSvg();$("b1").disabled=$("b2").disabled=!rem.length;
+$("trips").innerHTML=trips.length?trips.map((t,i)=>`<article class="trip" style="--c:${COL[i%8]}"><h3>Trip ${i+1}<small>leaves ${hm(t.start)}, back ${hm(t.end)}</small></h3>
+<div class="kv"><span>Load <b>${t.wt}/${t.W} kg</b>, <b>${t.vt}/${t.V} L</b></span><span>Urgency score <b>${t.score}</b></span><span>Distance <b>${t.len.toFixed(2)} km</b></span><span>Route chosen <b>${t.name}</b></span></div>
+<div class="kv"><span>Candidate routes: ${t.lens.map(([n,l])=>n+" "+l.toFixed(2)+" km").join(", ")}</span></div>
+<div class="wrap"><table><tr><th>Stop</th><th>Parcels</th><th>Arrives</th><th>Deadline</th><th>Status</th></tr>${t.t.slice(1).map((s,j)=>{const q=t.ps.filter(p=>p.dest===s),dl=Math.min(...q.map(p=>p.dl)),l=q.some(p=>t.late.includes(p));return`<tr><td>${j+1}. ${s}</td><td>${q.map(p=>p.id).join(", ")}</td><td>${hm(t.arr[s])}</td><td>${hm(dl)}</td><td class="${l?"late":"ok"}">${l?"Late":"On time"}</td></tr>`}).join("")}</table></div></article>`).join(""):`<p class="empty">No trips yet. Press Plan next trip to sort the parcels, fill the van and build a route.</p>`;
+$("queue").innerHTML=rem.length?`<table><tr><th>Parcel</th><th>Destination</th><th>kg</th><th>L</th><th>Priority</th><th>Deadline</th></tr>${rem.slice(0,10).map(p=>`<tr><td>${p.id}</td><td>${p.dest}</td><td>${p.w}</td><td>${p.v}</td><td>${p.prio}</td><td>${hm(p.dl)}</td></tr>`).join("")}</table>${rem.length>10?`<p class="empty" style="margin-top:6px">and ${rem.length-10} more</p>`:""}<p class="empty" style="margin-top:6px">Shown in the order the next trip will consider them.</p>`:`<p class="ok">All parcels are delivered.</p>`}
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function random(){const r=rng(++seed*7919),names=Object.keys(NODES).filter(n=>n!==DEPOT);return Array.from({length:15},(_,i)=>({id:"R"+String(i+1).padStart(3,"0"),dest:names[Math.floor(r()*names.length)],w:1+Math.floor(r()*12),v:1+Math.floor(r()*15),prio:1+Math.floor(r()*5),dl:+(2+r()*12).toFixed(1)}))}
+$("b1").onclick=()=>{planTrip();render()};$("b2").onclick=()=>{while(rem.length)planTrip();render()};$("b3").onclick=()=>reset(random());$("b4").onclick=()=>reset(base.slice());
+$("W").oninput=e=>{$("wo").textContent=e.target.value+" kg"};$("V").oninput=e=>{$("vo").textContent=e.target.value+" L"};$("W").onchange=$("V").onchange=$("alg").onchange=()=>reset();
+$("b5").onclick=()=>{const r=rng(5),ps=Array.from({length:2000},(_,i)=>({id:"P"+i,dl:+(2+r()*46).toFixed(1),prio:1+Math.floor(r()*5)})),o={};for(const k in SORT){const t=performance.now();SORT[k](ps);o[k]=performance.now()-t}const m=Math.max(...Object.values(o));
+$("bench").innerHTML=Object.entries(o).map(([k,v])=>`<div><span>${k}</span><i style="width:${Math.max(2,100*v/m)}%"></i><span>${v.toFixed(1)} ms</span></div>`).join("")};
+reset();
+</script></body></html>
